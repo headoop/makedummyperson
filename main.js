@@ -21,25 +21,23 @@ function getSurname() {
 
 
 function getBirthday() {
-    var d = (1000 * 60 * 60 * 24 * 365 * 20)
-    //console.log("20 Jahre: " + d);
+    var min = (1000 * 60 * 60 * 24 * 365 * 20)
+    var r = Math.floor(Math.random() * min);
     var now = new Date();
-    //var a = new Date(1970, 0, 1, 0, 0, 0, 0);
-    //var b = new Date(1990, 0, 1, 0, 0, 0, 0);
-    //var deltatwentyyears = (b - a);
-    //console.log(deltatwentyyears)
-    // heute - 20 Jahre + Zufallsjahre zwischen 1 und 20
-    var ms = Date.parse(now);
-    //console.log(ms);
-    var randdate = Math.floor(Math.random() * d);
-    var addtime = new Date(randdate);
     // heute - 20 Jahre - Zufallsjahre(1-20)
-    var birthdaystring = (now - d - addtime);
-    var birthday = new Date(birthdaystring);
-    var day = birthday.getDate();
-    var month = (1 + birthday.getMonth());
-    var year = birthday.getFullYear();
-    var bday = (day + "." + month + "." + year);
-    console.log(bday);
-    document.getElementById("date").innerHTML = bday;
+    var ms = (now - min - r);
+    var date = new Date(ms);
+    var day = date.getDate();
+    if (day < 10) {
+        day = "0" + day;
+    }
+    var month = (1 + date.getMonth());
+    //console.log(typeof month);
+    if (month < 10) {
+        month = "0" + month;
+    }
+    var year = date.getFullYear();
+    var birthday = (day + "." + month + "." + year);
+    console.log(birthday);
+    document.getElementById("date").innerHTML = birthday;
 }
