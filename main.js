@@ -1,22 +1,22 @@
 function getFemalePrename() {
     var r = Math.floor(Math.random() * 250);
     //console.log(r);
-	//console.log(femaleprenames[r]);
-    document.getElementById("femprename").innerHTML = femaleprenames[r];
+    //console.log(femaleprenames[r]);
+    document.getElementById("femprename").value = femaleprenames[r];
 }
 
 function getMalePrename() {
     var r = Math.floor(Math.random() * 250);
     //console.log(r);
-	//console.log(maleprenames[r]);
-    document.getElementById("maleprename").innerHTML = maleprenames[r];
+    //console.log(maleprenames[r]);
+    document.getElementById("maleprename").value = maleprenames[r];
 }
 
 function getSurname() {
     var r = Math.floor(Math.random() * 1000);
     //console.log(r);
-	//console.log(surnames[r]);
-    document.getElementById("surname").innerHTML = surnames[r];
+    //console.log(surnames[r]);
+    document.getElementById("surname").value = surnames[r];
 }
 
 
