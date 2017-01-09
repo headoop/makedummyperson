@@ -1,3 +1,10 @@
+/**
+ * project: maketestperson
+ * file: main.js
+ *
+ * (c) 2017 Christian Schult <cschult@devmem.de>
+ *
+ */
 function getFemalePrename() {
     var r = Math.floor(Math.random() * 250);
     //console.log(r);
@@ -19,7 +26,6 @@ function getSurname() {
     document.getElementById("surname").value = surnames[r];
 }
 
-
 function getBirthday() {
     var min = (1000 * 60 * 60 * 24 * 365 * 20)
     var r = Math.floor(Math.random() * min);
@@ -40,4 +46,9 @@ function getBirthday() {
     var birthday = (day + "." + month + "." + year);
     console.log(birthday);
     document.getElementById("date").innerHTML = birthday;
+}
+
+function copy_to_clipboard(id) {
+    document.getElementById(id).select();
+    document.execCommand('copy');
 }
