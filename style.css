@@ -1,3 +1,41 @@
 button {
     background-color: #4CAF50;
+    color: white;
+    #font-size: 12px;
+    padding: 8px 20px;
+    border-radius: 4px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    box-shadow: 0 2px #999
+}
+
+button:hover {background-color: #3e8e41}
+
+button:active {
+     background-color: #3e8e41;
+     box-shadow: 0 1px #666;
+     transform: translateY(2px);
+}
+
+.button {
+    background-color: #f44336;
+    color: white;
+    #font-size: 12px;
+    padding: 8px 20px;
+    border-radius: 4px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    box-shadow: 0 2px #999;
+}
+
+.button:hover {background-color: #f4511e}
+
+.button:active {
+    background-color: #f4511e;
+    box-shadow: 0 1px #666;
+    transform: translateY(2px);
 }
