@@ -1,4 +1,4 @@
-/*
+/**
  * project: maketestperson
  * file: surnames.js
  *
