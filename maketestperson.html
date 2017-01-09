@@ -2,6 +2,10 @@
 <html>
     <head>
         <meta charset="utf-8"/>
+        <meta name="description" content="generate random names and birthdays">
+        <meta name="keywords" content="generator, dummie, test, person, name, prename, birthday">
+        <meta name="author" content="Christian Schult">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <script type="text/javascript" src="femaleprenames.js"></script>
         <script type="text/javascript" src="maleprenames.js"></script>
         <script type="text/javascript" src="surnames.js"></script>
@@ -12,15 +16,20 @@
 
         <p><textarea id="femprename" name="femprename">female prename</textarea></p>
         <button type="button" onclick="getFemalePrename()">weiblicher Vorname</button>
+        <button type="button" onclick="copy_to_clipboard('femprename')">copy</button>
         <p></p>
         <p><textarea id="maleprename" name="maleprename">male prename</textarea></p>
         <button type="button" onclick="getMalePrename()">männlicher Vorname</button>
+        <button type="button" onclick="copy_to_clipboard('maleprename')">copy</button>
         <p></p>
         <p><textarea id="surname" name="surname">surname</textarea></p>
         <button type="button" onclick="getSurname()">Nachname</button>
+        <button type="button" onclick="copy_to_clipboard('surname')">copy</button>
         <p></p>
         <p><textarea id="date" name="date">birthday</textarea></p>
         <button type="button" onclick="getBirthday()">Geburtstag</button>
+        <button type="button" onclick="copy_to_clipboard('date')">copy</button>
         <p></p>
+
     </body>
 </html>
