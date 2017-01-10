@@ -26,11 +26,17 @@ function getSurname() {
     document.getElementById("surname").value = surnames[r];
 }
 
-function getBirthday() {
-    var min = (1000 * 60 * 60 * 24 * 365 * 20)
-    var r = Math.floor(Math.random() * min);
+function getBirthday(type) {
+    if (type == 'teenie') {
+        var min = (1000 * 60 * 60 * 24 * 365 * 13);
+        var range = (1000 * 60 * 60 * 24 * 365 * 4);
+    } else if (type == 'parent') {
+        var min = (1000 * 60 * 60 * 24 * 365 * 20);
+        var range = (1000 * 60 * 60 * 24 * 365 * 20);
+    }
+    var r = Math.floor(Math.random() * range);
     var now = new Date();
-    // heute - 20 Jahre - Zufallsjahre(1-20)
+    // today - lowest possible age - random age from range
     var ms = (now - min - r);
     var date = new Date(ms);
     var day = date.getDate();
@@ -38,14 +44,13 @@ function getBirthday() {
         day = "0" + day;
     }
     var month = (1 + date.getMonth());
-    //console.log(typeof month);
     if (month < 10) {
         month = "0" + month;
     }
     var year = date.getFullYear();
     var birthday = (day + "." + month + "." + year);
-    console.log(birthday);
-    document.getElementById("date").innerHTML = birthday;
+    //console.log(birthday);
+    document.getElementById(type).innerHTML = birthday;
 }
 
 function copy_to_clipboard(id) {
