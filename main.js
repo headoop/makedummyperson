@@ -27,7 +27,10 @@ function getSurname() {
 }
 
 function getBirthday(type) {
-    if (type == 'teenie') {
+    if (type == 'child') {
+        var min = (1000 * 60 * 60 * 24 * 365 * 3);
+        var range = (1000 * 60 * 60 * 24 * 365 * 10);
+    } else if (type == 'teenie') {
         var min = (1000 * 60 * 60 * 24 * 365 * 13);
         var range = (1000 * 60 * 60 * 24 * 365 * 4);
     } else if (type == 'parent') {
