@@ -1,7 +1,20 @@
+/*
+ * 
+ * project: maketestperson
+ * file: style.css
+ * (c) 2017 Christian Schult <cschult@devmem.de>
+ *
+ * palette:
+ * http://paletton.com/#uid=7030u0kl1Wx1x+IcEXDsUWkWEVB
+ */
+
+body {background-color: #FFA858;}
+
 button {
-    background-color: #4CAF50;
-    color: white;
-    #font-size: 12px;
+    /* background-color: #4CAF50; */
+    background-color: #1BD6F1;
+    /* color: white; */
+    /* font-size: 12px; */
     padding: 8px 20px;
     border-radius: 4px;
     display: inline-block;
@@ -11,18 +24,19 @@ button {
     box-shadow: 0 2px #999
 }
 
-button:hover {background-color: #3e8e41}
+/* button:hover {background-color: #3e8e41} */
+button:hover {background-color: #01D1EE}
 
 button:active {
-     background-color: #3e8e41;
+     background-color: #01D1EE;
      box-shadow: 0 1px #666;
      transform: translateY(2px);
 }
 
 .button {
-    background-color: #f44336;
-    color: white;
-    #font-size: 12px;
+    background-color: #FF2A19;
+    /* color: white; */
+    /* font-size: 12px; */
     padding: 8px 20px;
     border-radius: 4px;
     display: inline-block;
@@ -32,10 +46,16 @@ button:active {
     box-shadow: 0 2px #999;
 }
 
-.button:hover {background-color: #f4511e}
+.button:hover {background-color: #FF1300}
 
 .button:active {
-    background-color: #f4511e;
+    background-color: #FF1300;
     box-shadow: 0 1px #666;
     transform: translateY(2px);
+}
+
+input[type="text"], textarea {
+
+  background-color : #FFCB9A; 
+
 }
