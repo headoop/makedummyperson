@@ -12,33 +12,33 @@
   <script type="text/javascript" src="main.js"></script>
   <link rel="stylesheet" type="text/css" href="style.css">
 </head>
-<body>
-  <h1>dummy person generator</h1>
-
-  <p><textarea id="femprename" name="femprename" readonly="readonly">female prename</textarea></p>
-  <button type="button" onclick="getFemalePrename()">weiblicher Vorname</button>
-  <button type="button" onclick="copy_to_clipboard('femprename')">copy</button>
-  <p></p>
-  <p><textarea id="maleprename" name="maleprename" readonly="readonly">male prename</textarea></p>
-  <button type="button" onclick="getMalePrename()">männlicher Vorname</button>
-  <button type="button" onclick="copy_to_clipboard('maleprename')">copy</button>
-  <p></p>
-  <p><textarea id="surname" name="surname" readonly="readonly">surname</textarea></p>
-  <button type="button" onclick="getSurname()">Nachname</button>
-  <button type="button" onclick="copy_to_clipboard('surname')">copy</button>
-  <p></p>
-  <p><textarea id="child" name="date" readonly="readonly">birthday</textarea></p>
-  <button type="button" onclick="getBirthday('child')">Alter 3-12</button>
-  <button type="button" onclick="copy_to_clipboard('child')">copy</button>
-  <p></p>
-  <p><textarea id="teenie" name="date" readonly="readonly">birthday</textarea></p>
-  <button type="button" onclick="getBirthday('teenie')">Alter 13-17</button>
-  <button type="button" onclick="copy_to_clipboard('teenie')">copy</button>
-  <p></p>
-  <p><textarea id="parent" name="date" readonly="readonly">birthday</textarea></p>
-  <button type="button" onclick="getBirthday('parent')">Alter 20-40</button>
-  <button type="button" onclick="copy_to_clipboard('parent')">copy</button>
-  <p></p>
-  <input type="button" class="button" value="refresh page" onclick="location.reload(true);" />
-</body>
+  <body>
+    <h1>dummy person generator</h1>
+    <p></p>
+      <button type="button" onclick="getFemalePrename()">weiblicher Vorname</button>
+      <textarea id="femprename" name="femprename" rows=1 placeholder="female prename" readonly="readonly"></textarea>
+      <button type="button" onclick="copy_to_clipboard('femprename')">copy</button>
+    <p></p>
+      <button type="button" onclick="getMalePrename()">männlicher Vorname</button>
+      <textarea id="maleprename" name="maleprename" rows=1 placeholder="male prename" readonly="readonly"></textarea>
+      <button type="button" onclick="copy_to_clipboard('maleprename')">copy</button>
+    <p></p>
+      <button type="button" onclick="getSurname()">Nachname</button>
+      <textarea id="surname" name="surname" rows=1 placeholder="surname" readonly="readonly"></textarea>
+      <button type="button" onclick="copy_to_clipboard('surname')">copy</button>
+    <p></p>
+      <button type="button" onclick="getBirthday('child')">Alter 3-12</button>
+      <textarea id="child" name="date" rows=1 placeholder="birthday" readonly="readonly"></textarea>
+      <button type="button" onclick="copy_to_clipboard('child')">copy</button>
+    <p></p>
+      <button type="button" onclick="getBirthday('teenie')">Alter 13-17</button>
+      <textarea id="teenie" name="date" rows=1 placeholder="birthday" readonly="readonly"></textarea>
+      <button type="button" onclick="copy_to_clipboard('teenie')">copy</button>
+    <p></p>
+      <button type="button" onclick="getBirthday('parent')">Alter 20-40</button>
+      <textarea id="parent" name="date" rows=1 placeholder="birthday" readonly="readonly"></textarea>
+      <button type="button" onclick="copy_to_clipboard('parent')">copy</button>
+    <p></p>
+    <input type="button" class="button" value="refresh page" onclick="location.reload(true);" />
+  </body>
 </html>
