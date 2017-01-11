@@ -1,15 +1,37 @@
 /**
  * project: maketestperson
+ *
  * file: main.js
  *
  * (c) 2017 Christian Schult <cschult@devmem.de>
  *
  */
-function getFemalePrename() {
+
+
+
+function getGender() {
+    var genders = document.getElementsByName('gender');
+    var gender_value;
+    for(var i = 0; i < genders.length; i++){
+        if(genders[i].checked){
+            gender_value = genders[i].value;
+            console.log("gender_value = " + gender_value);
+            return gender_value;
+        }
+    }
+}
+
+function getPrename() {
+    var gender = getGender();
+    if (gender == 'm') {
+        namesarray = maleprenames;
+    } else {
+        namesarray = femaleprenames;
+    }
     var r = Math.floor(Math.random() * 250);
     //console.log(r);
     //console.log(femaleprenames[r]);
-    document.getElementById("femprename").value = femaleprenames[r];
+    document.getElementById("prename").value = namesarray[r];
 }
 
 function getMalePrename() {
