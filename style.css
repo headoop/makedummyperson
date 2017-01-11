@@ -18,7 +18,7 @@ button {
     background-color: #1BD6F1;
     /* color: white; */
     /* font-size: 12px; */
-    padding: 8px 20px;
+    padding: 6px 18px;
     border-radius: 4px;
     display: inline-block;
     border: none;
@@ -42,7 +42,7 @@ button:active {
     background-color: #FF2A19;
     /* color: white; */
     /* font-size: 12px; */
-    padding: 8px 20px;
+    padding: 6px 18px;
     border-radius: 4px;
     display: inline-block;
     border: none;
@@ -63,4 +63,5 @@ button:active {
 
 textarea {
     background-color : #FFCB9A;
+    vertical-align: middle;
 }
