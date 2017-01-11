@@ -15,13 +15,19 @@
   <body>
     <h1>dummy person generator</h1>
     <p></p>
-      <button type="button" onclick="getFemalePrename()">weiblicher Vorname</button>
-      <textarea id="femprename" name="femprename" rows=1 placeholder="female prename" readonly="readonly"></textarea>
-      <button type="button" onclick="copy_to_clipboard('femprename')">copy</button>
+      <label for="gender_m">männlich</label>
+      <input type="radio" name="gender" value="m" id="gender_m" checked="checked">
+      <label for="gender_f">weiblich</label>
+      <input type="radio" name="gender" value="f" id="gender_f">
+      <button type="button" onclick="getPrename()">Vorname</button>
+      <textarea id="prename" name="prename" rows=1 placeholder="prename" readonly="readonly"></textarea>
+      <button type="button" onclick="copy_to_clipboard('prename')">copy</button>
+      <!--
     <p></p>
       <button type="button" onclick="getMalePrename()">männlicher Vorname</button>
       <textarea id="maleprename" name="maleprename" rows=1 placeholder="male prename" readonly="readonly"></textarea>
       <button type="button" onclick="copy_to_clipboard('maleprename')">copy</button>
+      -->
     <p></p>
       <button type="button" onclick="getSurname()">Nachname</button>
       <textarea id="surname" name="surname" rows=1 placeholder="surname" readonly="readonly"></textarea>
