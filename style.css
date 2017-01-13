@@ -66,3 +66,11 @@ textarea {
     vertical-align: middle;
     /* text-align:center; */
 }
+
+label {
+    background-color: #1BD6F1;
+}
+
+label:hover {
+    background-color: #01D1EE;
+}
