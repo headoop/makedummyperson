@@ -64,4 +64,5 @@ button:active {
 textarea {
     background-color : #FFCB9A;
     vertical-align: middle;
+    /* text-align:center; */
 }
