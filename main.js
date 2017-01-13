@@ -7,13 +7,20 @@
  *
  */
 
-
+/*
+ * TODO
+ * - radio buttons for age bands
+ * - show age today next to birthday
+ * - grid layout with bootstrap
+ * - center output in textarea
+ *
+ */
 
 function getGender() {
     var genders = document.getElementsByName('gender');
     var gender_value;
-    for(var i = 0; i < genders.length; i++){
-        if(genders[i].checked){
+    for (var i = 0; i < genders.length; i++) {
+        if (genders[i].checked) {
             gender_value = genders[i].value;
             console.log("gender_value = " + gender_value);
             return gender_value;
@@ -34,12 +41,12 @@ function getPrename() {
     document.getElementById("prename").value = namesarray[r];
 }
 
-function getMalePrename() {
-    var r = Math.floor(Math.random() * 250);
-    //console.log(r);
-    //console.log(maleprenames[r]);
-    document.getElementById("maleprename").value = maleprenames[r];
-}
+//function getMalePrename() {
+//   var r = Math.floor(Math.random() * 250);
+//   //console.log(r);
+   //console.log(maleprenames[r]);
+//   document.getElementById("maleprename").value = maleprenames[r];
+//}
 
 function getSurname() {
     var r = Math.floor(Math.random() * 1000);
