@@ -28,6 +28,19 @@ function getGender() {
     }
 }
 
+function getAgerank() {
+    var agerank = document.getElementsByName('agerank');
+    var agerank_value;
+    for (var i = 0; i < agerank.length; i++) {
+        if (agerank[i].checked) {
+            agerank_value = agerank[i].value;
+            console.log("agerank_value = " + agerank_value);
+            return agerank_value;
+        }         
+    }
+}
+        
+
 function getPrename() {
     var gender = getGender();
     if (gender == 'm') {
@@ -55,14 +68,15 @@ function getSurname() {
     document.getElementById("surname").value = surnames[r];
 }
 
-function getBirthday(type) {
-    if (type == 'child') {
+function getBirthday() {
+    var type = getAgerank();
+    if (type == '3') {
         var min = (1000 * 60 * 60 * 24 * 365 * 3);
         var range = (1000 * 60 * 60 * 24 * 365 * 10);
-    } else if (type == 'teenie') {
+    } else if (type == '13') {
         var min = (1000 * 60 * 60 * 24 * 365 * 13);
         var range = (1000 * 60 * 60 * 24 * 365 * 4);
-    } else if (type == 'parent') {
+    } else if (type == '20') {
         var min = (1000 * 60 * 60 * 24 * 365 * 20);
         var range = (1000 * 60 * 60 * 24 * 365 * 20);
     }
@@ -82,7 +96,7 @@ function getBirthday(type) {
     var year = date.getFullYear();
     var birthday = (day + "." + month + "." + year);
     //console.log(birthday);
-    document.getElementById(type).innerHTML = birthday;
+    document.getElementById('birthday').innerHTML = birthday;
 }
 
 function copy_to_clipboard(id) {

@@ -33,6 +33,19 @@
       <textarea id="surname" name="surname" rows=1 placeholder="surname" readonly="readonly"></textarea>
       <button type="button" onclick="copy_to_clipboard('surname')">copy</button>
     <p></p>
+      <label for="agerank_3">3-12</label>
+      <input type="radio" name="agerank" value="3" id="agerank_3">
+      
+      <label for="agerank_13">13-17</label>
+      <input type="radio" name="agerank" value="13" id="agerank_13" checked="checked">
+
+      <label for="agerank_20">20-40</label>
+      <input type="radio" name="agerank" value="20" id="agerank_20">
+
+      <button type="button" onclick="getBirthday()">Geburtsdatum</button>
+      <textarea id="birthday" name="birthday" rows=1 placeholder="birthday" readonly="readonly"></textarea>
+    <p></p>
+    <!--
       <button type="button" onclick="getBirthday('child')">Alter 3-12</button>
       <textarea id="child" name="date" rows=1 placeholder="birthday" readonly="readonly"></textarea>
       <button type="button" onclick="copy_to_clipboard('child')">copy</button>
@@ -45,6 +58,7 @@
       <textarea id="parent" name="date" rows=1 placeholder="birthday" readonly="readonly"></textarea>
       <button type="button" onclick="copy_to_clipboard('parent')">copy</button>
     <p></p>
+    -->
     <input type="button" class="button" value="refresh page" onclick="location.reload(true);" />
   </body>
 </html>
