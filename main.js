@@ -11,6 +11,7 @@
  * TODO
  * - # radio buttons for age bands # done
  * - show age today next to birthday
+ * - integrate alter.html
  * - grid layout with bootstrap
  *
  */
@@ -33,7 +34,7 @@ function getAgerank() {
     for (var i = 0; i < agerank.length; i++) {
         if (agerank[i].checked) {
             agerank_value = agerank[i].value;
-            console.log("agerank_value = " + agerank_value);
+            //console.log("agerank_value = " + agerank_value);
             return agerank_value;
         }         
     }
@@ -95,7 +96,7 @@ function getBirthday() {
     var year = date.getFullYear();
     var birthday = (day + "." + month + "." + year);
     //console.log(birthday);
-    document.getElementById('birthday').innerHTML = birthday;
+    document.getElementById('birthday').value = birthday;
 }
 
 function copy_to_clipboard(id) {
