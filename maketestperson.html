@@ -18,29 +18,35 @@
 </header>
     <div id="content">
       <p></p>
-      <label for="gender_m">männlich</label>
+      <label for="gender_m" class="radio">männlich</label>
       <input type="radio" name="gender" value="m" id="gender_m" checked="checked">
-      <label for="gender_f">weiblich</label>
+      <label for="gender_f" class="radio">weiblich</label>
       <input type="radio" name="gender" value="f" id="gender_f">
 
       <button type="button" id="get" onclick="getPrename()">Vorname</button>
       <input type="text" id="prename" name="prename" readonly>
       <button type="button" id="copy" onclick="copy_to_clipboard('prename')">copy</button>
       <p></p>
+
       <button type="button" id="get" onclick="getSurname()">Nachname</button>
       <input type="text" id="surname" name="surname" readonly>
       <button type="button" id="copy" onclick="copy_to_clipboard('surname')">copy</button>
       <p></p>
-      <label for="agerank_3">3-12</label>
+      
+      <label for="agerank_3" class="radio">3-12</label>
       <input type="radio" name="agerank" value="3" id="agerank_3">
-      <label for="agerank_13">13-17</label>
+      <label for="agerank_13" class="radio">13-17</label>
       <input type="radio" name="agerank" value="13" id="agerank_13" checked="checked">
-      <label for="agerank_20">20-40</label>
+      <label for="agerank_20" class="radio">20-40</label>
       <input type="radio" name="agerank" value="20" id="agerank_20">
+      
       <button type="button" id="get" onclick="getBirthday()">Geburtsdatum</button>
-      <input type="text" id="birthday" name="birthday" readonly>
+      <input type="text" id="birthday" name="birthday" readonly size="10">
+      <input type="text" id="age" name="age" readonly size="2">
+      <label for="age" class="age">Alter</label>
       <button type="button" id="copy" onclick="copy_to_clipboard('birthday')">copy</button>
       <p></p>
+      
       <button type="button" id="refresh" onclick="location.reload(true);">refresh</button>
     </div>
     <footer>
