@@ -9,10 +9,9 @@
 
 /*
  * TODO
- * - radio buttons for age bands
+ * - # radio buttons for age bands # done
  * - show age today next to birthday
  * - grid layout with bootstrap
- * - center output in textarea
  *
  */
 
