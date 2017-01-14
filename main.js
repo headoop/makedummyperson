@@ -68,6 +68,26 @@ function getSurname() {
     document.getElementById("surname").value = surnames[r];
 }
 
+function getAge(day, month, year) {
+    var today = new Date();
+    var tday = today.getDate();
+    var tmonth = today.getMonth();
+    var tyear = today.getFullYear();
+
+    var lifetime = tyear - year;
+
+    if (month > tmonth) {
+        lifetime = lifetime - 1;
+    }
+    else if (month == tmonth) {
+        if (tday < day) {
+            lifetime = lifetime - 1;
+        }
+    }
+    console.log(lifetime);
+    return lifetime;
+}
+
 function getBirthday() {
     var type = getAgerank();
     if (type == '3') {
@@ -97,6 +117,8 @@ function getBirthday() {
     var birthday = (day + "." + month + "." + year);
     //console.log(birthday);
     document.getElementById('birthday').value = birthday;
+    var age = getAge(day, month, year);
+    document.getElementById('age').value = age;
 }
 
 function copy_to_clipboard(id) {
