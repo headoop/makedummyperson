@@ -131,7 +131,8 @@ button#refresh:active {
 }
 
 input {
-    background-color : #FFCB9A;
+    /* background-color : #FFCB9A; */
+    background-color: #e3e5e8;
     vertical-align: middle;
     padding-top: 5px;
     padding-bottom: 5px;
@@ -141,13 +142,13 @@ input {
     overflow: auto;
 }
 
-label {
+label.radio {
     padding: 6px 18px;
     border-radius: 5px;
     cursor: pointer;
     background-color: #9da5af;
 }
 
-label:hover {
+label.radio:hover {
     background-color: #737e8c;
 }
