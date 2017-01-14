@@ -12,54 +12,39 @@
   <script type="text/javascript" src="main.js"></script>
   <link rel="stylesheet" type="text/css" href="style.css">
 </head>
-  <body>
-    <h1>dummy person generator</h1>
-    <p></p>
+<body>
+  <div id="page">
+    <div id="header"></div>
+    <div id="content">
+      <h1>dummy person generator</h1>
+      <p></p>
       <label for="gender_m">männlich</label>
       <input type="radio" name="gender" value="m" id="gender_m" checked="checked">
       <label for="gender_f">weiblich</label>
       <input type="radio" name="gender" value="f" id="gender_f">
-      <button type="button" onclick="getPrename()">Vorname</button>
-      <textarea id="prename" name="prename" rows=1 placeholder="prename" readonly="readonly"></textarea>
-      <button type="button" onclick="copy_to_clipboard('prename')">copy</button>
-      <!--
-    <p></p>
-      <button type="button" onclick="getMalePrename()">männlicher Vorname</button>
-      <textarea id="maleprename" name="maleprename" rows=1 placeholder="male prename" readonly="readonly"></textarea>
-      <button type="button" onclick="copy_to_clipboard('maleprename')">copy</button>
-      -->
-    <p></p>
-      <button type="button" onclick="getSurname()">Nachname</button>
-      <textarea id="surname" name="surname" rows=1 placeholder="surname" readonly="readonly"></textarea>
-      <button type="button" onclick="copy_to_clipboard('surname')">copy</button>
-    <p></p>
+
+      <button type="button" id="get" onclick="getPrename()">Vorname</button>
+      <input type="text" id="prename" name="prename" readonly>
+      <button type="button" id="copy" onclick="copy_to_clipboard('prename')">copy</button>
+      <p></p>
+      <button type="button" id="get" onclick="getSurname()">Nachname</button>
+      <input type="text" id="surname" name="surname" readonly>
+      <button type="button" id="copy" onclick="copy_to_clipboard('surname')">copy</button>
+      <p></p>
       <label for="agerank_3">3-12</label>
       <input type="radio" name="agerank" value="3" id="agerank_3">
-      
       <label for="agerank_13">13-17</label>
       <input type="radio" name="agerank" value="13" id="agerank_13" checked="checked">
-
       <label for="agerank_20">20-40</label>
       <input type="radio" name="agerank" value="20" id="agerank_20">
-
-      <button type="button" onclick="getBirthday()">Geburtsdatum</button>
-      <textarea id="birthday" name="birthday" rows=1 placeholder="birthday" readonly="readonly"></textarea>
-      <button type="button" onclick="copy_to_clipboard('birthday')">copy</button>
-    <p></p>
-    <!--
-      <button type="button" onclick="getBirthday('child')">Alter 3-12</button>
-      <textarea id="child" name="date" rows=1 placeholder="birthday" readonly="readonly"></textarea>
-      <button type="button" onclick="copy_to_clipboard('child')">copy</button>
-    <p></p>
-      <button type="button" onclick="getBirthday('teenie')">Alter 13-17</button>
-      <textarea id="teenie" name="date" rows=1 placeholder="birthday" readonly="readonly"></textarea>
-      <button type="button" onclick="copy_to_clipboard('teenie')">copy</button>
-    <p></p>
-      <button type="button" onclick="getBirthday('parent')">Alter 20-40</button>
-      <textarea id="parent" name="date" rows=1 placeholder="birthday" readonly="readonly"></textarea>
-      <button type="button" onclick="copy_to_clipboard('parent')">copy</button>
-    <p></p>
-    -->
-    <input type="button" class="button" value="refresh page" onclick="location.reload(true);" />
-  </body>
+      <button type="button" id="get" onclick="getBirthday()">Geburtsdatum</button>
+      <input type="text" id="birthday" name="birthday" readonly>
+      <button type="button" id="copy" onclick="copy_to_clipboard('birthday')">copy</button>
+      <p></p>
+    </div>
+    <div id="footer">
+        <button type="button" id="refresh" onclick="location.reload(true);">refresh</button>
+    </div>
+  </div>
+</body>
 </html>
