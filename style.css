@@ -13,7 +13,7 @@ body {
     background-color: #FFA858;
 }
 
-button {
+button#get {
     /* background-color: #4CAF50; */
     background-color: #1BD6F1;
     /* color: white; */
@@ -28,17 +28,43 @@ button {
 }
 
 /* button:hover {background-color: #3e8e41} */
-button:hover {
-    background-color: #01D1EE
+button#get:hover {
+    background-color: #01C1EF
 }
 
-button:active {
-     background-color: #01D1EE;
+button#get:active {
+     background-color: #01C1EF;
      box-shadow: 0 1px #666;
      transform: translateY(2px);
 }
 
-.button {
+button#copy {
+    /* background-color: #4CAF50; */
+    background-color: #18F63F;
+    /* color: white; */
+    /* font-size: 12px; */
+    padding: 6px 18px;
+    border-radius: 4px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    box-shadow: 0 2px #999
+}
+
+/* button:hover {background-color: #3e8e41} */
+button#copy:hover {
+    background-color: #00d800
+}
+
+button#copy:active {
+     background-color: #00d800;
+     box-shadow: 0 1px #666;
+     transform: translateY(2px);
+}
+
+
+button#refresh {
     background-color: #FF2A19;
     /* color: white; */
     /* font-size: 12px; */
@@ -51,26 +77,36 @@ button:active {
     box-shadow: 0 2px #999;
 }
 
-.button:hover {
+button#refresh:hover {
     background-color: #FF1300
 }
 
-.button:active {
+button#refresh:active {
     background-color: #FF1300;
     box-shadow: 0 1px #666;
     transform: translateY(2px);
 }
 
-textarea {
+input {
     background-color : #FFCB9A;
     vertical-align: middle;
-    /* text-align:center; */
+    padding-top: 5px;
+    padding-bottom: 5px;
+    text-align:center;
+    border-style: none; 
+    border-color: Transparent; 
+    overflow: auto;
 }
 
 label {
-    background-color: #1BD6F1;
+    padding: 6px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    /* background-color: #1BD6F1; */
+    background-color: #ff8719;
 }
 
 label:hover {
-    background-color: #01D1EE;
+    /* background-color: #01D1DD; */
+    background-color: #ff7a00;
 }
