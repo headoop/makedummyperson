@@ -10,7 +10,7 @@
 /*
  * TODO
  * - # radio buttons for age bands # done
- * - show age today next to birthday
+ * - # show age today next to birthday # done
  * - integrate alter.html
  * - grid layout with bootstrap
  *
@@ -117,7 +117,7 @@ function getBirthday() {
     var birthday = (day + "." + month + "." + year);
     //console.log(birthday);
     document.getElementById('birthday').value = birthday;
-    var age = getAge(day, month, year);
+    var age = getAge(day, month - 1, year);
     document.getElementById('age').value = age;
 }
 
