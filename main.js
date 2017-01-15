@@ -41,13 +41,6 @@ function getPrename() {
     document.getElementById("prename").value = namesarray[r];
 }
 
-//function getMalePrename() {
-//   var r = Math.floor(Math.random() * 250);
-//   //console.log(r);
-   //console.log(maleprenames[r]);
-//   document.getElementById("maleprename").value = maleprenames[r];
-//}
-
 function getSurname() {
     var r = Math.floor(Math.random() * 1000);
     //console.log(r);
