@@ -2,7 +2,7 @@
 generate random names and birthdays
 
 I had to make up dummy names and birthdays for testing purposes. So I wrote this
-little javascript/html project because i am lazy.
+little javascript/html project because I am lazy.
 
 Put all files in the same folder and open maketestperson.html in your web browser.
 
