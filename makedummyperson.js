@@ -1,7 +1,7 @@
 /**
  * project: makedummyperson
  *
- * file: main.js
+ * file: makedummyperson.js
  *
  * (c) 2017 Christian Schult <cschult@devmem.de>
  *
