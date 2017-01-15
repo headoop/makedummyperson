@@ -72,14 +72,14 @@ function makeBirthdayDate() {
     const MILLISECONDS365DAYS = (1000 * 60 * 60 * 24 * 365);
     var type = getRadioValue('agerank');
     if (type == '3') {
-        var min = (1000 * 60 * 60 * 24 * 365 * 3);
-        var range = (1000 * 60 * 60 * 24 * 365 * 10);
+        var min = (MILLISECONDS365DAYS * 3);
+        var range = (MILLISECONDS365DAYS * 10);
     } else if (type == '13') {
-        var min = (1000 * 60 * 60 * 24 * 365 * 13);
-        var range = (1000 * 60 * 60 * 24 * 365 * 4);
+        var min = (MILLISECONDS365DAYS * 13);
+        var range = (MILLISECONDS365DAYS * 4);
     } else if (type == '20') {
-        var min = (1000 * 60 * 60 * 24 * 365 * 20);
-        var range = (1000 * 60 * 60 * 24 * 365 * 20);
+        var min = (MILLISECONDS365DAYS * 20);
+        var range = (MILLISECONDS365DAYS * 20);
     }
     var r = Math.floor(Math.random() * range);
     var now = new Date();
