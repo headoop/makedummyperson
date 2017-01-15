@@ -16,33 +16,20 @@
  *
  */
 
-function getGender() {
-    var genders = document.getElementsByName('gender');
-    var gender_value;
-    for (var i = 0; i < genders.length; i++) {
-        if (genders[i].checked) {
-            gender_value = genders[i].value;
-            console.log("gender_value = " + gender_value);
-            return gender_value;
+function getRadioValue(radioName) {
+    var radios = document.getElementsByName(radioName);
+    var radioValue;
+    for (var i = 0; i < radios.length; i++) {
+        if (radios[i].checked) {
+            radioValue = radios[i].value;
+            //console.log("radioValue = " + radioName + ": " + radioValue);
+            return radioValue;
         }
     }
-}
-
-function getAgerank() {
-    var agerank = document.getElementsByName('agerank');
-    var agerank_value;
-    for (var i = 0; i < agerank.length; i++) {
-        if (agerank[i].checked) {
-            agerank_value = agerank[i].value;
-            //console.log("agerank_value = " + agerank_value);
-            return agerank_value;
-        }         
-    }
-}
-        
+}      
 
 function getPrename() {
-    var gender = getGender();
+    var gender = getRadioValue('gender');
     if (gender == 'm') {
         namesarray = maleprenames;
     } else {
@@ -88,8 +75,9 @@ function getAge(day, month, year) {
     return lifetime;
 }
 
-function getBirthday() {
-    var type = getAgerank();
+function makeBirthdayDate() {
+    const MILLISECONDS365DAYS = (1000 * 60 * 60 * 24 * 365);
+    var type = getRadioValue('agerank');
     if (type == '3') {
         var min = (1000 * 60 * 60 * 24 * 365 * 3);
         var range = (1000 * 60 * 60 * 24 * 365 * 10);
