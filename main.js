@@ -1,5 +1,5 @@
 /**
- * project: maketestperson
+ * project: makedummyperson
  *
  * file: main.js
  *

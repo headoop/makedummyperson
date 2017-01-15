@@ -1,5 +1,5 @@
 /**
- * project: maketestperson
+ * project: makedummyperson
  * file: surnames.js
  *
  * (c) 2017 Christian Schult <cschult@devmem.de>
