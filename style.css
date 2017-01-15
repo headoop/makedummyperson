@@ -87,7 +87,8 @@ button#get:active {
 }
 
 button#copy {
-    background-color: #54ab54;
+    /*background-color: #54ab54;*/
+    background-color: #339966;
     color: #eef2f7;
     padding: 6px 18px;
     border-radius: 5px;
@@ -100,11 +101,13 @@ button#copy {
 }
 
 button#copy:hover {
-    background-color: #438943;
+    /*background-color: #438943;*/
+    background-color: #26734d;
 }
 
 button#copy:active {
-     background-color: #438943;
+     /*background-color: #438943;*/
+     background-color: #26734d;
      transform: translateY(2px);
 }
 
