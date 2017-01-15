@@ -8,11 +8,7 @@
  */
 
 /*
- * TODO
- * - # radio buttons for age bands # done
- * - # show age today next to birthday # done
- * - integrate alter.html
- * - grid layout with bootstrap
+ * TODO:
  *
  */
 
