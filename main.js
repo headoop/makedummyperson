@@ -31,14 +31,14 @@ function getRadioValue(radioName) {
 function getPrename() {
     var gender = getRadioValue('gender');
     if (gender == 'm') {
-        namesarray = maleprenames;
+        prenames = maleprenames;
     } else {
-        namesarray = femaleprenames;
+        prenames = femaleprenames;
     }
     var r = Math.floor(Math.random() * 1000);
     //console.log(r);
     //console.log(femaleprenames[r]);
-    document.getElementById("prename").value = namesarray[r];
+    document.getElementById("prename").value = prenames[r];
 }
 
 function getSurname() {
@@ -48,24 +48,24 @@ function getSurname() {
     document.getElementById("surname").value = surnames[r];
 }
 
-function getAge(day, month, year) {
+function ageYearsToday(day, month, year) {
     var today = new Date();
-    var tday = today.getDate();
-    var tmonth = today.getMonth();
-    var tyear = today.getFullYear();
+    var todayDay = today.getDate();
+    var todayMonth = today.getMonth();
+    var todayYear = today.getFullYear();
 
-    var lifetime = tyear - year;
+    var ageYears = todayYear - year;
 
-    if (month > tmonth) {
-        lifetime = lifetime - 1;
+    if (month > todayMonth) {
+        ageYears = ageYears - 1;
     }
-    else if (month == tmonth) {
-        if (tday < day) {
-            lifetime = lifetime - 1;
+    else if (month == todayMonth) {
+        if (todayDay < day) {
+            ageYears = ageYears - 1;
         }
     }
-    console.log(lifetime);
-    return lifetime;
+    //console.log(ageYears);
+    return ageYears;
 }
 
 function makeBirthdayDate() {
@@ -98,7 +98,7 @@ function makeBirthdayDate() {
     var birthday = (day + "." + month + "." + year);
     //console.log(birthday);
     document.getElementById('birthday').value = birthday;
-    var age = getAge(day, month - 1, year);
+    var age = ageYearsToday(day, month - 1, year);
     document.getElementById('age').value = age;
 }
 
