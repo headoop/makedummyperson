@@ -21,37 +21,54 @@
   <h1>dummy person generator</h1>
 </header>
     <div id="content">
-      <p></p>
+      <div class="row">
+      <div class="radios">
       <input type="radio" name="gender" value="m" id="gender_m" checked="checked">
       <label for="gender_m" class="radio">männlich</label>
       <input type="radio" name="gender" value="f" id="gender_f">
       <label for="gender_f" class="radio">weiblich</label>
-
+      </div>
+      <div class="buttons">
       <button type="button" id="get" onclick="getPrename()">Vorname</button>
       <input type="text" id="prename" name="prename" readonly>
       <button type="button" id="copy" onclick="copy_to_clipboard('prename')">copy</button>
-      <p></p>
+      </div>
+      </div>
+      <p class="clear"></p>
 
+      <div class="row">
+      <div class="buttons">
       <button type="button" id="get" onclick="getSurname()">Nachname</button>
       <input type="text" id="surname" name="surname" readonly>
       <button type="button" id="copy" onclick="copy_to_clipboard('surname')">copy</button>
-      <p></p>
+      </div>
+      </div>
+      <p class="clear"></p>
       
+      <div class="row">
+      <div class="radios">
       <input type="radio" name="agerank" value="3" id="agerank_3">
       <label for="agerank_3" class="radio">3-12</label>
       <input type="radio" name="agerank" value="13" id="agerank_13" checked="checked">
       <label for="agerank_13" class="radio">13-17</label>
       <input type="radio" name="agerank" value="20" id="agerank_20">
       <label for="agerank_20" class="radio">20-40</label>
-      
+      </div>
+      <div class="buttons">
       <button type="button" id="get" onclick="makeBirthdayDate()">Geburtsdatum</button>
-      <input type="text" id="birthday" name="birthday" readonly size="10">
+      <input type="text" id="birthday" name="birthday" readonly size="11">
       <input type="text" id="age" name="age" readonly size="2">
       <label for="age" class="age">Alter</label>
       <button type="button" id="copy" onclick="copy_to_clipboard('birthday')">copy</button>
-      <p></p>
+      </div>
+      </div>
+      <p class="clear"></p>
       
+      <div class="row">
+      <div class="refreshbuttons">
       <button type="button" id="refresh" onclick="location.reload(true);">refresh</button>
+      </div>
+      </div>
     </div>
     <footer>
       <address>&copy; <a href="mailto:Christian Schult <cschult@devmem.de>">Christian Schult &lt;cschult@devmem.de&gt;</a></address>
