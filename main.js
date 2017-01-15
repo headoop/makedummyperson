@@ -35,7 +35,7 @@ function getPrename() {
     } else {
         namesarray = femaleprenames;
     }
-    var r = Math.floor(Math.random() * 250);
+    var r = Math.floor(Math.random() * 1000);
     //console.log(r);
     //console.log(femaleprenames[r]);
     document.getElementById("prename").value = namesarray[r];
