@@ -22,10 +22,10 @@
 </header>
     <div id="content">
       <p></p>
-      <label for="gender_m" class="radio">männlich</label>
       <input type="radio" name="gender" value="m" id="gender_m" checked="checked">
-      <label for="gender_f" class="radio">weiblich</label>
+      <label for="gender_m" class="radio">männlich</label>
       <input type="radio" name="gender" value="f" id="gender_f">
+      <label for="gender_f" class="radio">weiblich</label>
 
       <button type="button" id="get" onclick="getPrename()">Vorname</button>
       <input type="text" id="prename" name="prename" readonly>
@@ -37,12 +37,12 @@
       <button type="button" id="copy" onclick="copy_to_clipboard('surname')">copy</button>
       <p></p>
       
-      <label for="agerank_3" class="radio">3-12</label>
       <input type="radio" name="agerank" value="3" id="agerank_3">
-      <label for="agerank_13" class="radio">13-17</label>
+      <label for="agerank_3" class="radio">3-12</label>
       <input type="radio" name="agerank" value="13" id="agerank_13" checked="checked">
-      <label for="agerank_20" class="radio">20-40</label>
+      <label for="agerank_13" class="radio">13-17</label>
       <input type="radio" name="agerank" value="20" id="agerank_20">
+      <label for="agerank_20" class="radio">20-40</label>
       
       <button type="button" id="get" onclick="makeBirthdayDate()">Geburtsdatum</button>
       <input type="text" id="birthday" name="birthday" readonly size="10">
