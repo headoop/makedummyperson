@@ -1,6 +1,3 @@
-[submodule "extern/bootstrap"]
-	path = extern/bootstrap
-	url = https://github.com/twbs/bootstrap.git
 [submodule "extern/jquery"]
 	path = extern/jquery
 	url = git@github.com:jquery/jquery.git
