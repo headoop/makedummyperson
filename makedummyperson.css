@@ -15,10 +15,22 @@
  *
  */
 
+.jumbotron {
+    background-color: #a7b3a5!important;
+}
 
 .bg-1 {
-    background-color: #cbcbca;
-    color: "black";
+    background-color: #eae3ea;
+    /*color: "black";*/
+}
+
+
+address {
+    color: #343334;
+}
+
+a[href^="mailto"] {
+    color: #343334;
 }
 
 
@@ -33,16 +45,16 @@
     margin:2em;
 }
 
+/*
 .footer {
   position: absolute;
   bottom: 0;
   width: 100%;
-  /* Set the fixed height of the footer here */
+   Set the fixed height of the footer here
   height: 60px;
   background-color: #a6a5a5;
 }
-
-
+*/
 ./*container#top {
     margin-top: 10em;
 }
