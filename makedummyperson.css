@@ -45,6 +45,16 @@ a[href^="mailto"] {
     margin:2em;
 }
 
+input#age {
+    background-color: #eae3ea;
+    border: none;
+    border-color: transparent;
+    background: transparent;
+    /*outline: none;*/
+    /*outline-offset: 0;*/
+    box-shadow: none;
+}
+
 /*
 .footer {
   position: absolute;
