@@ -101,4 +101,34 @@ function makeBirthdayDate() {
 function copy_to_clipboard(id) {
     document.getElementById(id).select();
     document.execCommand('copy');
+    // testLocalstorage();
+}
+
+function testLocalstorage() {
+    if (typeof(Storage) !== "undefined") {
+        // Code for localStorage/sessionStorage.
+        console.log("Local Storage!");
+    } else {
+        // Sorry! No Web Storage support..
+        console.log("No Web Storage support...");
+    }
+}
+
+function saveLocalstorage() {
+    console.log("safe button pressed");
+    // Store
+    gender = getRadioValue('gender');
+    console.log("gender: " + gender);
+    prename = document.getElementById("prename").value;
+    console.log("prename: " + prename);
+    surname = document.getElementById("surname").value;
+    console.log("surname: " + surname);
+    birthday = document.getElementById('birthday').value;
+    console.log("birthday: " + birthday);
+    concat = (gender + ' ' + prename + ' ' + surname + ' ' + birthday);
+    console.log("concat: " + concat);
+    id = new Date();
+    localStorage.setItem(id, concat);
+    // node
+    document.getElementById('localstorage').innerHTML = localStorage.getItem(id);
 }
