@@ -28,6 +28,12 @@
     margin-bottom: 30px;
 }
 
+.bg-2 {
+    background-color: #a7b3a5;
+    border-bottom: black;
+    border-width: 1px;
+}
+
 
 address {
     color: #343334;
