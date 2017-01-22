@@ -118,12 +118,12 @@ function saveLocalstorage() {
     console.log("safe button pressed");
     // Store
     gender = getRadioValue('gender');
-    // if (gender == "m") {
-    // gender = "&#9794;";
-    // } else if (gender == "f") {
-        // gender = "&#9792;";
-    // }
-    // console.log("gender: " + gender);
+    if (gender == "m") {
+        gender = '♂';
+    } else if (gender == "f") {
+        gender = '♀';
+    }
+    console.log("gender: " + gender);
     prename = document.getElementById("prename").value;
     // console.log("prename: " + prename);
     surname = document.getElementById("surname").value;
