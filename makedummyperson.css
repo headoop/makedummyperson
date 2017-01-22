@@ -42,6 +42,10 @@
     margin-bottom: 1em;
 }
 
+#spheading {
+    margin: 2em;
+}
+
 address {
     color: #343334;
 }
