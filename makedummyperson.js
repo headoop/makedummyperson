@@ -136,5 +136,4 @@ function saveLocalstorage() {
     console.log(id);
     localStorage.setItem(id, concat);
     // node
-    document.getElementById('localstorage').innerHTML = localStorage.getItem(id);
 }
