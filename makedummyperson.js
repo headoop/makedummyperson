@@ -160,3 +160,11 @@ function deleteLocalstorageItem(key) {
     localStorage.removeItem(key);
     document.getElementById(key).outerHTML='';
 }
+
+function clearLocalstorage() {
+    localStorage.clear();
+    document.getElementById('persons').outerHTML='';
+    var new_persons = document.createElement('p');
+    new_persons.setAttribute('id', 'persons');
+    document.getElementById('localstorage').appendChild(new_persons);
+}
