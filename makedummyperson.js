@@ -101,7 +101,7 @@ function makeBirthdayDate() {
 function copy_to_clipboard(id) {
     document.getElementById(id).select();
     document.execCommand('copy');
-    // testLocalstorage();
+    // testLocalstorage;
 }
 
 function testLocalstorage() {
@@ -118,16 +118,22 @@ function saveLocalstorage() {
     console.log("safe button pressed");
     // Store
     gender = getRadioValue('gender');
-    console.log("gender: " + gender);
+    // if (gender == "m") {
+    // gender = "&#9794;";
+    // } else if (gender == "f") {
+        // gender = "&#9792;";
+    // }
+    // console.log("gender: " + gender);
     prename = document.getElementById("prename").value;
-    console.log("prename: " + prename);
+    // console.log("prename: " + prename);
     surname = document.getElementById("surname").value;
-    console.log("surname: " + surname);
+    // console.log("surname: " + surname);
     birthday = document.getElementById('birthday').value;
-    console.log("birthday: " + birthday);
+    // console.log("birthday: " + birthday);
     concat = (gender + ' ' + prename + ' ' + surname + ' ' + birthday);
-    console.log("concat: " + concat);
-    id = new Date();
+    // console.log("concat: " + concat);
+    id = new Date().getTime();
+    console.log(id);
     localStorage.setItem(id, concat);
     // node
     document.getElementById('localstorage').innerHTML = localStorage.getItem(id);
