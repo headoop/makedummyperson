@@ -1,62 +1,62 @@
 <!DOCTYPE html>
 <html>
-<head>
-  <meta charset="utf-8"/>
-  <meta name="description" content="generate random names and birthdays">
-  <meta name="keywords" content="generator, dummy, test, person, name, prename, birthday">
-  <meta name="author" content="Christian Schult">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script src="femaleprenames.js"></script>
-  <script src="maleprenames.js"></script>
-  <script src="surnames.js"></script>
-  <script src="makedummyperson.js"></script>
-  <link rel="stylesheet" href="extern/bootstrap.min.css">
-  <link rel="stylesheet" type="text/css" href="makedummyperson.css">
-</head>
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="description" content="generate random names and birthdays">
+    <meta name="keywords" content="generator, dummy, test, person, name, prename, birthday">
+    <meta name="author" content="Christian Schult">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="femaleprenames.js"></script>
+    <script src="maleprenames.js"></script>
+    <script src="surnames.js"></script>
+    <script src="makedummyperson.js"></script>
+    <link rel="stylesheet" href="extern/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="makedummyperson.css">
+  </head>
 
-<body>
-  <!-- <div class="container text-center"> -->
-  <div class="jumbotron text-center" id="jumbotron">
-    <!-- <div class="page-header"> -->
-      <h1>dummy person generator</h1>
-        <p class="lead">random female and male names, prenames and birthdays of children, teenies and grown ups</p>
-        <p></p>
-      <address><small>&copy; <a href="mailto:Christian Schult <cschult@devmem.de>">Christian Schult &lt;cschult@devmem.de&gt;</a></small></address>
-    <!-- </div> -->
-  </div>
+  <body>
+    <!-- <div class="container text-center" id="top"> -->
+    <div class="jumbotron text-center" id="jumbotron">
+      <!-- <div class="page-header"> -->
+        <h2>dummy person generator</h2>
+          <p class="lead"><small>erzeuge zufällige Namen und Geburtstage</small></p>
+          <p></p>
+        <address><small>&copy; <a href="mailto:Christian Schult <cschult@devmem.de>">Christian Schult &lt;cschult@devmem.de&gt;</a></small></address>
+      <!-- </div> -->
+    </div>
 
     <div class="container bg-1 text-right" id="top">
 
-        <div class="form-inline">
-          <div class="form-group">
-            <input type="radio" name="gender" value="m" id="gender_m" checked="checked">
-            <!-- <label for="gender_m" class="radio">männlich</label> -->
-            <label class="btn btn-info" checked="checked" for="gender_m">männlich</label>
-          </div>
-          <div class="form-group">
-            <input type="radio" name="gender" value="f" id="gender_f">
-            <!-- <label for="gender_f" class="radio">weiblich</label> -->
-            <label class="btn btn-info" for="gender_f">weiblich</label>
-          </div>
-          <div class="form-group">
-            <button type="button" class="btn btn-primary" id="get" onclick="getPrename()">Vorname</button>
-            <label class="sr-only" for="prename">prename</label>
-            <input type="text" class="form-control" id="prename" name="prename" readonly>
-          </div>
-          <div class="form-group">
-            <button type="button" class="btn btn-success" id="copy" onclick="copy_to_clipboard('prename')">copy</button>
-          </div>
-        </div> <!-- end form-inline -->
+      <div class="form-inline">
+        <div class="form-group">
+          <input type="radio" name="gender" value="m" id="gender_m" checked="checked">
+          <!-- <label for="gender_m" class="radio">männlich</label> -->
+          <label class="btn btn-info" checked="checked" for="gender_m">männlich</label>
+        </div>
+        <div class="form-group">
+          <input type="radio" name="gender" value="f" id="gender_f">
+          <!-- <label for="gender_f" class="radio">weiblich</label> -->
+          <label class="btn btn-info" for="gender_f">weiblich</label>
+        </div>
+        <div class="form-group">
+          <button type="button" class="btn btn-primary" id="get" onclick="getPrename()">Vorname</button>
+          <label class="sr-only" for="prename">prename</label>
+          <input type="text" class="form-control" id="prename" name="prename" readonly>
+        </div>
+        <div class="form-group">
+          <button type="button" class="btn btn-success" id="copy" onclick="copy_to_clipboard('prename')">kopieren</button>
+        </div>
+      </div> <!-- end form-inline -->
 
-        <div class="form-inline">
-          <div class="form-group">
-            <button type="button" class="btn btn-primary" id="get" onclick="getSurname()">Nachname</button>
-            <label class="sr-only" for="surname">surname</label>
-            <input type="text" class="form-control" id="surname" name="surname" readonly>
-            <button type="button" class="btn btn-success" id="copy" onclick="copy_to_clipboard('surname')">copy</button>
-          </div>
-        </div> <!-- end form-inline -->
-      
+      <div class="form-inline">
+        <div class="form-group">
+          <button type="button" class="btn btn-primary" id="get" onclick="getSurname()">Nachname</button>
+          <label class="sr-only" for="surname">surname</label>
+          <input type="text" class="form-control" id="surname" name="surname" readonly>
+          <button type="button" class="btn btn-success" id="copy" onclick="copy_to_clipboard('surname')">kopieren</button>
+        </div>
+      </div> <!-- end form-inline -->
+    
       <div class="form-inline">
         <div class="form-group">
           <input type="radio" name="agerank" value="3" id="agerank_3">
@@ -76,7 +76,7 @@
           <input type="text" class="form-control" id="birthday" name="birthday" readonly>
         </div>
         <div class="form-group">
-          <button type="button" class="btn btn-success" id="copy" onclick="copy_to_clipboard('birthday')">copy</button>
+          <button type="button" class="btn btn-success" id="copy" onclick="copy_to_clipboard('birthday')">kopieren</button>
         </div>
       </div> <!-- end form-inline -->
 
@@ -90,20 +90,25 @@
       
       <div class="form-inline text-center">
         <div class="form-group">
-          <button type="submit" class="btn btn-success" onclick="saveLocalstorage()">save</button>
+          <button type="submit" class="btn btn-success" onclick="saveLocalstorage()">speichern</button>
         </div>
       </div> <!-- end form-inline -->
 
     </div> <!-- end container -->
 
-<div class="container" id="localstorage">
+    <div class="container bg-2" id="localstorage">
+      <p id="spheading">
+        <h4>gespeicherte Personen</h4>
+      </p>
+      <!-- <hr> -->
+      <div class="h_rule"></div>
       <p id="persons"></p>  
-    </div> <!-- end container -->
+    <!-- </div> end container -->
 
-    <div class="container" id="deleteall">
+    <!-- <div class="container" id="deleteall"> -->
       <div class="form-inline text-center">
         <div class="form-group">
-          <button type="submit" class="btn btn-danger" onclick="clearLocalstorage()">delete all</button>
+          <button type="submit" class="btn btn-danger" onclick="clearLocalstorage()">alle löschen</button>
         </div>
       </div> <!-- end form-inline -->
     </div> <!-- end container -->
