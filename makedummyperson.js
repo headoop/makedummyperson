@@ -137,3 +137,20 @@ function saveLocalstorage() {
     localStorage.setItem(id, concat);
     createItem(id);
 }
+
+function createItem(id) {
+    var persons = document.getElementById('persons');
+    var new_p = document.createElement('p');
+    new_p.setAttribute('id', id);
+    var button = document.createElement('button');
+    var button_text = document.createTextNode('delete');
+    // button.setAttribute('id', id);
+    button.setAttribute('type', 'button');
+    button.setAttribute('class', 'btn btn-danger')
+    button.setAttribute('onclick', 'deleteLocalstorageItem(' + id + ')');
+    button.appendChild(button_text);
+    var newText = document.createTextNode(localStorage.getItem(id) + ' ');
+    persons.appendChild(new_p);
+    new_p.appendChild(newText);
+    new_p.appendChild(button);
+}
