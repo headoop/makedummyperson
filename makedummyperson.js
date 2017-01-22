@@ -135,4 +135,5 @@ function saveLocalstorage() {
     id = new Date().getTime();
     console.log(id);
     localStorage.setItem(id, concat);
+    createItem(id);
 }
