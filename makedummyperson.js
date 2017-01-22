@@ -154,3 +154,9 @@ function createItem(id) {
     new_p.appendChild(newText);
     new_p.appendChild(button);
 }
+
+function deleteLocalstorageItem(key) {
+    console.log('delete: ' + key);
+    localStorage.removeItem(key);
+    document.getElementById(key).outerHTML='';
+}
