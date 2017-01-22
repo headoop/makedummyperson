@@ -17,6 +17,9 @@
 
 .jumbotron {
     background-color: #a7b3a5!important;
+    /*height: 200px;*/
+    padding-top: 0.7em;
+    padding-bottom: 0.7em;
 }
 
 .bg-1 {
