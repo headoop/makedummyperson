@@ -90,25 +90,22 @@
       
       <div class="form-inline text-center">
         <div class="form-group">
-          <button type="submit" class="btn btn-warning" onclick="location.reload(true);">refresh</button>
-        </div>
-      </div> <!-- end form-inline -->
-
-      <div class="form-inline text-center">
-        <div class="form-group">
           <button type="submit" class="btn btn-success" onclick="saveLocalstorage()">save</button>
         </div>
       </div> <!-- end form-inline -->
 
     </div> <!-- end container -->
-    <div class="container" id="localstorage">
-      
-    </div>
 
-    <!-- <footer class="footer"> -->
-      <!-- <div class="container text-center"> -->
-        <!-- <address>&copy; <a href="mailto:Christian Schult <cschult@devmem.de>">Christian Schult &lt;cschult@devmem.de&gt;</a></address> -->
-      <!-- </div> -->
-    <!-- </footer> -->
+<div class="container" id="localstorage">
+      <p id="persons"></p>  
+    </div> <!-- end container -->
+
+    <div class="container" id="deleteall">
+      <div class="form-inline text-center">
+        <div class="form-group">
+          <button type="submit" class="btn btn-danger" onclick="clearLocalstorage()">delete all</button>
+        </div>
+      </div> <!-- end form-inline -->
+    </div> <!-- end container -->
   </body>
 </html>
