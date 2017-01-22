@@ -168,3 +168,13 @@ function clearLocalstorage() {
     new_persons.setAttribute('id', 'persons');
     document.getElementById('localstorage').appendChild(new_persons);
 }
+function init() {
+    if (localStorage.length != 0) {
+        // for (var key in localStorage) {
+        for (var i = 0; i < localStorage.length; i++){
+            key = localStorage.key(i);
+            createItem(key);
+            console.log(key, localStorage[key]);
+        }
+    }
+}
