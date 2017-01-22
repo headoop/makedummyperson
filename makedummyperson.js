@@ -143,10 +143,10 @@ function createItem(id) {
     var new_p = document.createElement('p');
     new_p.setAttribute('id', id);
     var button = document.createElement('button');
-    var button_text = document.createTextNode('delete');
+    var button_text = document.createTextNode('löschen');
     // button.setAttribute('id', id);
     button.setAttribute('type', 'button');
-    button.setAttribute('class', 'btn btn-danger')
+    button.setAttribute('class', 'btn btn-danger btn-xs')
     button.setAttribute('onclick', 'deleteLocalstorageItem(' + id + ')');
     button.appendChild(button_text);
     var newText = document.createTextNode(localStorage.getItem(id) + ' ');
