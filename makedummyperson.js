@@ -23,7 +23,7 @@ function getRadioValue(radioName) {
     for (var i = 0; i < radios.length; i++) {
         if (radios[i].checked) {
             radioValue = radios[i].value;
-            //console.log("radioValue = " + radioName + ": " + radioValue);
+            // console.log("radioValue = " + radioName + ": " + radioValue);
             return radioValue;
         }
     }
@@ -40,7 +40,7 @@ function getPrename() {
         prenames = femaleprenames;
     }
     var r = Math.floor(Math.random() * 1000);
-    //console.log(r);
+    // console.log(r);
     //console.log(femaleprenames[r]);
     document.getElementById("prename").value = prenames[r];
 }
@@ -69,7 +69,7 @@ function ageYearsToday(day, month, year) {
             ageYears = ageYears - 1;
         }
     }
-    //console.log(ageYears);
+    // console.log(ageYears);
     return ageYears;
 }
 
@@ -94,11 +94,26 @@ function getMinMaxYears() {
     return [minborder, maxborder];
 }
 
+function trimDate(date) {
+    var day = date.getDate();
+    if (day < 10) {
+        day = "0" + day;
+    }
+    var month = (1 + date.getMonth());
+    if (month < 10) {
+        month = "0" + month;
+    }
+    // var year = date.getFullYear();
+    //console.log(birthday);
+    return [day, month];
+}
+
 function makeBirthdayDate() {
 
     var minmaxyears = getMinMaxYears();
     var minyears = minmaxyears[0];
     var maxyears = minmaxyears[1];
+    // console.log(minyears);
 
     // var nowMS = now.getTime();
     var dateMin = new Date(now);
@@ -109,22 +124,18 @@ function makeBirthdayDate() {
 
     var newDateMS = getRandomInt(dateMinYears, dateMaxYears);
     var newDate = new Date(newDateMS);
-    console.log("newDateMS: " + newDateMS);
-    console.log("newDate: " + newDate);
 
-    var day = newDate.getDate();
-    if (day < 10) {
-        day = "0" + day;
-    }
-    var month = (1 + newDate.getMonth());
-    if (month < 10) {
-        month = "0" + month;
-    }
-    var year = newDate.getFullYear();
-    var birthday = (day + "." + month + "." + year);
-    //console.log(birthday);
+    var trimmedDate = trimDate(newDate);
+    var trimmedDay = trimmedDate[0];
+    var trimmedMonth = trimmedDate[1];
+    var trimmedYear = newDate.getFullYear();
+    var birthday = (trimmedDay + "." + trimmedMonth + "." + trimmedYear);
+    // console.log("newDateMS: " + newDateMS);
+    // console.log("newDate: " + newDate);
+    // console.log(birthday);
     document.getElementById('birthday').value = birthday;
-    var age = ageYearsToday(day, month - 1, year);
+
+    var age = ageYearsToday(trimmedDay, trimmedMonth - 1, trimmedYear);
     document.getElementById('age').value = age;
 }
 
@@ -141,7 +152,7 @@ function savePerson() {
     } else if (gender == "f") {
         gender = '♀';
     }
-    console.log("gender: " + gender);
+    // console.log("gender: " + gender);
     var prename = document.getElementById("prename").value;
     // console.log("prename: " + prename);
     var surname = document.getElementById("surname").value;
@@ -151,7 +162,7 @@ function savePerson() {
     var concat = (gender + ' ' + prename + ' ' + surname + ' ' + birthday);
     // console.log("concat: " + concat);
     var id = new Date().getTime();
-    console.log(id);
+    // console.log(id);
     localStorage.setItem(id, concat);
     writePersonHtml(id);
 }
