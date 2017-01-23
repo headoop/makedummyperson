@@ -77,19 +77,19 @@ function getRandomInt(min, max) {
     return Math.floor(Math.random() * (max - min + 1) + min);
 }
 
-function makeBirthdayDate() {
-    var minyears;
-    var maxyears;
+function getMinMaxYears() {
+    var minborder;
+    var maxborder;
     var type = getRadioValue('agerank');
     if (type == '3') {
-        minyears = 3;
-        maxyears = 13;
+        minborder = 3;
+        maxborder = 13;
     } else if (type == '13') {
-        minyears = 13;
-        maxyears = 18;
+        minborder = 13;
+        maxborder = 17;
     } else if (type == '20') {
-        minyears = 20;
-        maxyears = 40;
+        minborder = 20;
+        maxborder = 40;
     }
 
     var nowMS = now.getTime();
