@@ -133,16 +133,6 @@ function copy_to_clipboard(id) {
     document.execCommand('copy');
 }
 
-// function testLocalstorage() {
-//     if (typeof(Storage) !== "undefined") {
-//         // Code for localStorage/sessionStorage.
-//         console.log("Local Storage!");
-//     } else {
-//         // Sorry! No Web Storage support..
-//         console.log("No Web Storage support...");
-//     }
-// }
-
 function savePerson() {
     // console.log("safe button pressed");
     var gender = getRadioValue('gender');
