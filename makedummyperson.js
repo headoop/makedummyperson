@@ -171,7 +171,7 @@ function clearLocalstorage() {
 
 window.onload = init;
 function init() {
-    if (localStorage.length != 0) {
+    if (localStorage.length !== 0) {
         // for (var key in localStorage) {
         for (var i = 0; i < localStorage.length; i++){
             key = localStorage.key(i);
