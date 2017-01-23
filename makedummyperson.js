@@ -104,15 +104,15 @@ function copy_to_clipboard(id) {
     // testLocalstorage;
 }
 
-function testLocalstorage() {
-    if (typeof(Storage) !== "undefined") {
-        // Code for localStorage/sessionStorage.
-        console.log("Local Storage!");
-    } else {
-        // Sorry! No Web Storage support..
-        console.log("No Web Storage support...");
-    }
-}
+// function testLocalstorage() {
+//     if (typeof(Storage) !== "undefined") {
+//         // Code for localStorage/sessionStorage.
+//         console.log("Local Storage!");
+//     } else {
+//         // Sorry! No Web Storage support..
+//         console.log("No Web Storage support...");
+//     }
+// }
 
 function saveLocalstorage() {
     console.log("safe button pressed");
