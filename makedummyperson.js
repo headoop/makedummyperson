@@ -67,15 +67,17 @@ function ageYearsToday(day, month, year) {
 function makeBirthdayDate() {
     var MILLISECONDS365DAYS = (1000 * 60 * 60 * 24 * 365);
     var type = getRadioValue('agerank');
+    var min;
+    var range;
     if (type == '3') {
-        var min = (MILLISECONDS365DAYS * 3);
-        var range = (MILLISECONDS365DAYS * 10);
+        min = (MILLISECONDS365DAYS * 3);
+        range = (MILLISECONDS365DAYS * 10);
     } else if (type == '13') {
-        var min = (MILLISECONDS365DAYS * 13);
-        var range = (MILLISECONDS365DAYS * 4);
+        min = (MILLISECONDS365DAYS * 13);
+        range = (MILLISECONDS365DAYS * 4);
     } else if (type == '20') {
-        var min = (MILLISECONDS365DAYS * 20);
-        var range = (MILLISECONDS365DAYS * 20);
+        min = (MILLISECONDS365DAYS * 20);
+        range = (MILLISECONDS365DAYS * 20);
     }
     var r = Math.floor(Math.random() * range);
     var now = new Date();
