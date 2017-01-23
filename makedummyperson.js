@@ -160,7 +160,7 @@ function writePersonHtml(id) {
 }
 
 function deletePerson(key) {
-    console.log('delete: ' + key);
+    // console.log('delete: ' + key);
     localStorage.removeItem(key);
     document.getElementById(key).outerHTML='';
 }
@@ -181,14 +181,14 @@ function deletePersons() {
     removePersonsHtml();
 }
 
-window.onload = init;
 function init() {
     if (localStorage.length !== 0) {
-        // for (var key in localStorage) {
         for (var i = 0; i < localStorage.length; i++){
             var key = localStorage.key(i);
             writePersonHtml(key);
-            console.log(key, localStorage[key]);
+            // console.log(key, localStorage[key]);
         }
     }
 }
+
+window.onload = init;
