@@ -91,6 +91,14 @@ function getMinMaxYears() {
         minborder = 20;
         maxborder = 40;
     }
+    return [minborder, maxborder];
+}
+
+function makeBirthdayDate() {
+
+    var minmaxyears = getMinMaxYears();
+    var minyears = minmaxyears[0];
+    var maxyears = minmaxyears[1];
 
     var nowMS = now.getTime();
     var dateMin = new Date(nowMS);
