@@ -65,7 +65,7 @@ function ageYearsToday(day, month, year) {
 }
 
 function makeBirthdayDate() {
-    const MILLISECONDS365DAYS = (1000 * 60 * 60 * 24 * 365);
+    var MILLISECONDS365DAYS = (1000 * 60 * 60 * 24 * 365);
     var type = getRadioValue('agerank');
     if (type == '3') {
         var min = (MILLISECONDS365DAYS * 3);
