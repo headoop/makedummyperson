@@ -151,7 +151,7 @@ function createPersonHtml(id) {
     // button.setAttribute('id', id);
     button.setAttribute('type', 'button');
     button.setAttribute('class', 'btn btn-danger btn-xs');
-    button.setAttribute('onclick', 'deleteLocalstorageItem(' + id + ')');
+    button.setAttribute('onclick', 'deletePerson(' + id + ')');
     button.appendChild(button_text);
     var newText = document.createTextNode(localStorage.getItem(id) + ' ');
     persons.appendChild(new_p);
@@ -159,7 +159,7 @@ function createPersonHtml(id) {
     new_p.appendChild(button);
 }
 
-function deleteLocalstorageItem(key) {
+function deletePerson(key) {
     console.log('delete: ' + key);
     localStorage.removeItem(key);
     document.getElementById(key).outerHTML='';
