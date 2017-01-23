@@ -26,6 +26,7 @@ function getRadioValue(radioName) {
 
 function getPrename() {
     var gender = getRadioValue('gender');
+    var prenames;
     if (gender == 'm') {
         prenames = maleprenames;
     } else {
