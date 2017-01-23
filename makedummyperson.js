@@ -121,22 +121,22 @@ function copy_to_clipboard(id) {
 
 function savePerson() {
     // console.log("safe button pressed");
-    gender = getRadioValue('gender');
+    var gender = getRadioValue('gender');
     if (gender == "m") {
         gender = '♂';
     } else if (gender == "f") {
         gender = '♀';
     }
     console.log("gender: " + gender);
-    prename = document.getElementById("prename").value;
+    var prename = document.getElementById("prename").value;
     // console.log("prename: " + prename);
-    surname = document.getElementById("surname").value;
+    var surname = document.getElementById("surname").value;
     // console.log("surname: " + surname);
-    birthday = document.getElementById('birthday').value;
+    var birthday = document.getElementById('birthday').value;
     // console.log("birthday: " + birthday);
-    concat = (gender + ' ' + prename + ' ' + surname + ' ' + birthday);
+    var concat = (gender + ' ' + prename + ' ' + surname + ' ' + birthday);
     // console.log("concat: " + concat);
-    id = new Date().getTime();
+    var id = new Date().getTime();
     console.log(id);
     localStorage.setItem(id, concat);
     createPersonHtml(id);
@@ -178,7 +178,7 @@ function init() {
     if (localStorage.length !== 0) {
         // for (var key in localStorage) {
         for (var i = 0; i < localStorage.length; i++){
-            key = localStorage.key(i);
+            var key = localStorage.key(i);
             createPersonHtml(key);
             console.log(key, localStorage[key]);
         }
