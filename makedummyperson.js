@@ -44,6 +44,7 @@ function getSurname() {
     var r = Math.floor(Math.random() * 1000);
     //console.log(r);
     //console.log(surnames[r]);
+    // surnames is defined in file surnames.js
     document.getElementById("surname").value = surnames[r];
 }
 
