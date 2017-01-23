@@ -78,6 +78,8 @@ function getRandomInt(min, max) {
 }
 
 function makeBirthdayDate() {
+    var minyears;
+    var maxyears;
     var type = getRadioValue('agerank');
     if (type == '3') {
         minyears = 3;
