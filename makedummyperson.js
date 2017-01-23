@@ -167,6 +167,9 @@ function deletePerson(key) {
 
 function clearLocalstorage() {
     localStorage.clear();
+}
+
+function removePersonsHtml() {
     document.getElementById('persons').outerHTML='';
     var new_persons = document.createElement('p');
     new_persons.setAttribute('id', 'persons');
