@@ -179,7 +179,7 @@ function init() {
         // for (var key in localStorage) {
         for (var i = 0; i < localStorage.length; i++){
             var key = localStorage.key(i);
-            createPersonHtml(key);
+            writePersonHtml(key);
             console.log(key, localStorage[key]);
         }
     }
