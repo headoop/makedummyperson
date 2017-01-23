@@ -14,7 +14,7 @@
 
 // some global vars
 var now = new Date();
-var MILLISECONDS365DAYS = (1000 * 60 * 60 * 24 * 365);
+//var MILLISECONDS365DAYS = (1000 * 60 * 60 * 24 * 365);
 
 
 function getRadioValue(radioName) {
