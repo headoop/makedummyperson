@@ -176,6 +176,11 @@ function removePersonsHtml() {
     document.getElementById('localstorage').appendChild(new_persons);
 }
 
+function deletePersons() {
+    clearLocalstorage();
+    removePersonsHtml();
+}
+
 window.onload = init;
 function init() {
     if (localStorage.length !== 0) {
