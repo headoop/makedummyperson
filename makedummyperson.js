@@ -27,6 +27,8 @@ function getRadioValue(radioName) {
 function getPrename() {
     var gender = getRadioValue('gender');
     var prenames;
+    // vars maleprenames and femaleprenames are defined
+    // in file maleprenames.js and femaleprenames.js
     if (gender == 'm') {
         prenames = maleprenames;
     } else {
