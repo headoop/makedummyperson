@@ -29,6 +29,7 @@ function getRadioValue(radioName) {
     }
 }      
 
+// called from button id getprename
 function getPrename() {
     var gender = getRadioValue('gender');
     var prenames;
@@ -45,6 +46,7 @@ function getPrename() {
     document.getElementById("prename").value = prenames[r];
 }
 
+// called from button id getsurname
 function getSurname() {
     var r = Math.floor(Math.random() * 1000);
     //console.log(r);
@@ -108,6 +110,7 @@ function trimDate(date) {
     return [day, month];
 }
 
+// called from button id getbirthday
 function makeBirthdayDate() {
 
     var minmaxyears = getMinMaxYears();
@@ -139,11 +142,13 @@ function makeBirthdayDate() {
     document.getElementById('age').value = age;
 }
 
+// called from button id copy
 function copy_to_clipboard(id) {
     document.getElementById(id).select();
     document.execCommand('copy');
 }
 
+// called from button id saveperson
 function savePerson() {
     // console.log("safe button pressed");
     var gender = getRadioValue('gender');
