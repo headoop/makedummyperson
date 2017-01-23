@@ -73,34 +73,44 @@ function ageYearsToday(day, month, year) {
     return ageYears;
 }
 
+function getRandomInt(min, max) {
+    return Math.floor(Math.random() * (max - min + 1) + min);
+}
+
 function makeBirthdayDate() {
     var type = getRadioValue('agerank');
-    var min;
-    var range;
     if (type == '3') {
-        min = (MILLISECONDS365DAYS * 3);
-        range = (MILLISECONDS365DAYS * 10);
+        minyears = 3;
+        maxyears = 13;
     } else if (type == '13') {
-        min = (MILLISECONDS365DAYS * 13);
-        range = (MILLISECONDS365DAYS * 4);
+        minyears = 13;
+        maxyears = 18;
     } else if (type == '20') {
-        min = (MILLISECONDS365DAYS * 20);
-        range = (MILLISECONDS365DAYS * 20);
+        minyears = 20;
+        maxyears = 40;
     }
-    var r = Math.floor(Math.random() * range);
-    // var now = new Date();
-    // today - lowest possible age - random age from range
-    var ms = (now - min - r);
-    var date = new Date(ms);
-    var day = date.getDate();
+
+    var nowMS = now.getTime();
+    var dateMin = new Date(nowMS);
+    var dateMax = new Date(nowMS);
+
+    var dateMinYears = new Date(dateMin.setYear(dateMin.getFullYear() - minyears)).getTime();
+    var dateMaxYears = new Date(dateMax.setYear(dateMax.getFullYear() - maxyears)).getTime();
+
+    var newDateMS = getRandomInt(dateMinYears, dateMaxYears);
+    var newDate = new Date(newDateMS);
+    console.log("newDateMS: " + newDateMS);
+    console.log("newDate: " + newDate);
+
+    var day = newDate.getDate();
     if (day < 10) {
         day = "0" + day;
     }
-    var month = (1 + date.getMonth());
+    var month = (1 + newDate.getMonth());
     if (month < 10) {
         month = "0" + month;
     }
-    var year = date.getFullYear();
+    var year = newDate.getFullYear();
     var birthday = (day + "." + month + "." + year);
     //console.log(birthday);
     document.getElementById('birthday').value = birthday;
