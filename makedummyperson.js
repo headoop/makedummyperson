@@ -139,10 +139,10 @@ function savePerson() {
     var id = new Date().getTime();
     console.log(id);
     localStorage.setItem(id, concat);
-    createPersonHtml(id);
+    writePersonHtml(id);
 }
 
-function createPersonHtml(id) {
+function writePersonHtml(id) {
     var persons = document.getElementById('persons');
     var new_p = document.createElement('p');
     new_p.setAttribute('id', id);
