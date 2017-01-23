@@ -101,7 +101,6 @@ function makeBirthdayDate() {
 function copy_to_clipboard(id) {
     document.getElementById(id).select();
     document.execCommand('copy');
-    // testLocalstorage;
 }
 
 // function testLocalstorage() {
@@ -115,8 +114,7 @@ function copy_to_clipboard(id) {
 // }
 
 function saveLocalstorage() {
-    console.log("safe button pressed");
-    // Store
+    // console.log("safe button pressed");
     gender = getRadioValue('gender');
     if (gender == "m") {
         gender = '♂';
