@@ -113,7 +113,7 @@ function copy_to_clipboard(id) {
 //     }
 // }
 
-function saveLocalstorage() {
+function savePerson() {
     // console.log("safe button pressed");
     gender = getRadioValue('gender');
     if (gender == "m") {
