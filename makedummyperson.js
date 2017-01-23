@@ -12,6 +12,11 @@
  *
  */
 
+// some global vars
+var now = new Date();
+var MILLISECONDS365DAYS = (1000 * 60 * 60 * 24 * 365);
+
+
 function getRadioValue(radioName) {
     var radios = document.getElementsByName(radioName);
     var radioValue;
@@ -49,7 +54,7 @@ function getSurname() {
 }
 
 function ageYearsToday(day, month, year) {
-    var today = new Date();
+    var today = now;
     var todayDay = today.getDate();
     var todayMonth = today.getMonth();
     var todayYear = today.getFullYear();
@@ -69,7 +74,6 @@ function ageYearsToday(day, month, year) {
 }
 
 function makeBirthdayDate() {
-    var MILLISECONDS365DAYS = (1000 * 60 * 60 * 24 * 365);
     var type = getRadioValue('agerank');
     var min;
     var range;
@@ -84,7 +88,7 @@ function makeBirthdayDate() {
         range = (MILLISECONDS365DAYS * 20);
     }
     var r = Math.floor(Math.random() * range);
-    var now = new Date();
+    // var now = new Date();
     // today - lowest possible age - random age from range
     var ms = (now - min - r);
     var date = new Date(ms);
