@@ -133,10 +133,10 @@ function saveLocalstorage() {
     id = new Date().getTime();
     console.log(id);
     localStorage.setItem(id, concat);
-    createItem(id);
+    createPersonHtml(id);
 }
 
-function createItem(id) {
+function createPersonHtml(id) {
     var persons = document.getElementById('persons');
     var new_p = document.createElement('p');
     new_p.setAttribute('id', id);
@@ -173,7 +173,7 @@ function init() {
         // for (var key in localStorage) {
         for (var i = 0; i < localStorage.length; i++){
             key = localStorage.key(i);
-            createItem(key);
+            createPersonHtml(key);
             console.log(key, localStorage[key]);
         }
     }
