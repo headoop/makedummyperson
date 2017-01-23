@@ -146,7 +146,7 @@ function createItem(id) {
     var button_text = document.createTextNode('löschen');
     // button.setAttribute('id', id);
     button.setAttribute('type', 'button');
-    button.setAttribute('class', 'btn btn-danger btn-xs')
+    button.setAttribute('class', 'btn btn-danger btn-xs');
     button.setAttribute('onclick', 'deleteLocalstorageItem(' + id + ')');
     button.appendChild(button_text);
     var newText = document.createTextNode(localStorage.getItem(id) + ' ');
