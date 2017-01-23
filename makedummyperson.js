@@ -100,9 +100,9 @@ function makeBirthdayDate() {
     var minyears = minmaxyears[0];
     var maxyears = minmaxyears[1];
 
-    var nowMS = now.getTime();
-    var dateMin = new Date(nowMS);
-    var dateMax = new Date(nowMS);
+    // var nowMS = now.getTime();
+    var dateMin = new Date(now);
+    var dateMax = new Date(now);
 
     var dateMinYears = new Date(dateMin.setYear(dateMin.getFullYear() - minyears)).getTime();
     var dateMaxYears = new Date(dateMax.setYear(dateMax.getFullYear() - maxyears)).getTime();
