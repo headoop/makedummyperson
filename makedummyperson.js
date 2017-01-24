@@ -82,16 +82,20 @@ function getRandomInt(min, max) {
 function getMinMaxYears() {
     var minborder;
     var maxborder;
-    var type = getRadioValue('agerank');
-    if (type == '3') {
-        minborder = 3;
-        maxborder = 13;
-    } else if (type == '13') {
-        minborder = 13;
-        maxborder = 17;
-    } else if (type == '20') {
-        minborder = 20;
-        maxborder = 40;
+    var selection = getRadioValue('agerank');
+
+    switch (selection) {
+        case '3':
+            minborder = 3;
+            maxborder = 13;
+            break;
+        case '13':
+            minborder = 13;
+            maxborder = 17;
+            break;
+        case '20':
+            minborder = 20;
+            maxborder = 40;
     }
     return [minborder, maxborder];
 }
