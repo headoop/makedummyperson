@@ -113,11 +113,11 @@ function makeDateOfBirth() {
     // console.log(minyears);
 
     let today = new Date();
-    let dateMin = new Date(today);
-    let dateMax = new Date(today);
+    let dateMin = new Date(today.valueOf());
+    let dateMax = new Date(today.valueOf());
 
-    let dateMinYears = new Date(dateMin.setYear(dateMin.getFullYear() - minyears)).getTime();
-    let dateMaxYears = new Date(dateMax.setYear(dateMax.getFullYear() - maxyears)).getTime();
+    let dateMinYears = new Date(dateMin.setYear(dateMin.getFullYear() - minyears)).valueOf();
+    let dateMaxYears = new Date(dateMax.setYear(dateMax.getFullYear() - maxyears)).valueOf();
 
     let dateOfBirthMilliseconds = getRandomInt(dateMinYears, dateMaxYears);
     let dateOfBirth = new Date(dateOfBirthMilliseconds);
