@@ -1,4 +1,4 @@
-/**
+/*
  * project: makedummyperson
  *
  * file: makedummyperson.js
@@ -12,12 +12,7 @@
  *
  */
 
-// /*jshint strict:false */
 'use strict';
-
-// some global vars
-let now = new Date();
-
 
 function getRadioValue(radioName) {
     let radios = document.getElementsByName(radioName);
@@ -34,18 +29,16 @@ function getRadioValue(radioName) {
 function getFirstName() {
     let gender = getRadioValue('gender');
     let firstnames;
-    // lets malefirstnames and femalefirstnames are defined
-    // in file malefirstnames.js and femalefirstnames.js
+    // vars malefirstnames and femalefirstnames are defined
+    // in files malefirstnames.js and femalefirstnames.js
     if (gender == 'm') {
         firstnames = malefirstnames;
-        console.log('firstname: ' + firstnames);
     } else {
         firstnames = femalefirstnames;
-        console.log('firstname: ' + firstnames);
     }
     let r = Math.floor(Math.random() * 1000);
     // console.log(r);
-    console.log(firstnames[r]);
+    // console.log(firstnames[r]);
     document.getElementById('firstname').value = firstnames[r];
 }
 
@@ -58,19 +51,23 @@ function getLastName() {
     document.getElementById('lastname').value = lastnames[r];
 }
 
-function ageYearsToday(day, month, year) {
-    let today = now;
+function ageYearsToday(today, newDate) {
+    
+    // console.log('today: ' + today);
     let todayDay = today.getDate();
     let todayMonth = today.getMonth();
     let todayYear = today.getFullYear();
+    let newDay = newDate.getDate();
+    let newMonth = newDate.getMonth();
+    let newYear = newDate.getFullYear();
 
-    let ageYears = todayYear - year;
+    let ageYears = todayYear - newYear;
 
-    if (month > todayMonth) {
+    if (newMonth > todayMonth) {
         ageYears = ageYears - 1;
     }
-    else if (month == todayMonth) {
-        if (todayDay < day) {
+    else if (newMonth == todayMonth) {
+        if (todayDay < newDay) {
             ageYears = ageYears - 1;
         }
     }
@@ -103,19 +100,7 @@ function getMinMaxYears() {
     return [minborder, maxborder];
 }
 
-function trimDate(date) {
-    let day = date.getDate();
-    if (day < 10) {
-        day = '0' + day;
-    }
-    let month = (1 + date.getMonth());
-    if (month < 10) {
-        month = '0' + month;
-    }
-    // let year = date.getFullYear();
-    //console.log(dateofbirth);
-    return [day, month];
-}
+function pad(n) {return n < 10 ? '0' + n : n;}
 
 // called from button id dateofbirth
 function makeDateOfBirth() {
@@ -125,27 +110,21 @@ function makeDateOfBirth() {
     let maxyears = minmaxyears[1];
     // console.log(minyears);
 
-    // let nowMS = now.getTime();
-    let dateMin = new Date(now);
-    let dateMax = new Date(now);
+    let today = new Date();
+    let dateMin = new Date(today);
+    let dateMax = new Date(today);
 
     let dateMinYears = new Date(dateMin.setYear(dateMin.getFullYear() - minyears)).getTime();
     let dateMaxYears = new Date(dateMax.setYear(dateMax.getFullYear() - maxyears)).getTime();
 
-    let newDateMS = getRandomInt(dateMinYears, dateMaxYears);
-    let newDate = new Date(newDateMS);
+    let dateOfBirthMilliseconds = getRandomInt(dateMinYears, dateMaxYears);
+    let dateOfBirth = new Date(dateOfBirthMilliseconds);
 
-    let trimmedDate = trimDate(newDate);
-    let trimmedDay = trimmedDate[0];
-    let trimmedMonth = trimmedDate[1];
-    let trimmedYear = newDate.getFullYear();
-    let dateofbirth = (trimmedDay + '.' + trimmedMonth + '.' + trimmedYear);
-    // console.log('newDateMS: ' + newDateMS);
-    // console.log('newDate: ' + newDate);
-    // console.log(dateofbirth);
-    document.getElementById('dateofbirth').value = dateofbirth;
-
-    let age = ageYearsToday(trimmedDay, trimmedMonth - 1, trimmedYear);
+    let options = { year: 'numeric', month: '2-digit', day: '2-digit' };
+    let newDateString = dateOfBirth.toLocaleDateString('de-DE', options);
+    // console.log(dateOfBirth.toLocaleDateString('de-DE', options));
+    document.getElementById('dateofbirth').value = newDateString;
+    let age = ageYearsToday(today, dateOfBirth);
     document.getElementById('age').value = age;
 }
 
