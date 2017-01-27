@@ -85,16 +85,20 @@ function getMinMaxYears() {
     let selection = getRadioValue('agerank');
 
     switch (selection) {
-        case '3':
-            minborder = 3;
-            maxborder = 13;
+        case '0':
+            minborder = 0;
+            maxborder = 6;
             break;
-        case '13':
-            minborder = 13;
+        case '6':
+            minborder = 6;
             maxborder = 17;
             break;
-        case '20':
-            minborder = 20;
+        case '18':
+            minborder = 18;
+            maxborder = 20;
+            break;
+        case '21':
+            minborder = 21;
             maxborder = 40;
     }
     return [minborder, maxborder];
