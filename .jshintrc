@@ -1,0 +1,12 @@
+{
+    "esversion": 6,
+    "browser": true,                /* allow use of 'document' DOM element */
+    "devel": true,                  /* allow use of 'console.log()' */
+    "globalstrict": true,
+    "globals": {
+        "femalefirstnames": true,
+        "malefirstnames": true,
+        "surnames": true
+    }
+}
+
