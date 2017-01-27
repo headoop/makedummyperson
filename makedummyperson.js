@@ -24,7 +24,7 @@ function getRadioValue(radioName) {
     for (let i = 0; i < radios.length; i++) {
         if (radios[i].checked) {
             let radioValue = radios[i].value;
-            // console.log("radioValue = " + radioName + ": " + radioValue);
+            // console.log('radioValue = ' + radioName + ': ' + radioValue);
             return radioValue;
         }
     }
@@ -38,15 +38,15 @@ function getFirstName() {
     // in file malefirstnames.js and femalefirstnames.js
     if (gender == 'm') {
         firstnames = malefirstnames;
-        console.log("firstname: " + firstnames);
+        console.log('firstname: ' + firstnames);
     } else {
         firstnames = femalefirstnames;
-        console.log("firstname: " + firstnames);
+        console.log('firstname: ' + firstnames);
     }
     let r = Math.floor(Math.random() * 1000);
     // console.log(r);
     console.log(firstnames[r]);
-    document.getElementById("firstname").value = firstnames[r];
+    document.getElementById('firstname').value = firstnames[r];
 }
 
 // called from button id getlastname
@@ -55,7 +55,7 @@ function getLastName() {
     //console.log(r);
     //console.log(lastnames[r]);
     // lastnames is defined in file lastnames.js
-    document.getElementById("lastname").value = lastnames[r];
+    document.getElementById('lastname').value = lastnames[r];
 }
 
 function ageYearsToday(day, month, year) {
@@ -106,11 +106,11 @@ function getMinMaxYears() {
 function trimDate(date) {
     let day = date.getDate();
     if (day < 10) {
-        day = "0" + day;
+        day = '0' + day;
     }
     let month = (1 + date.getMonth());
     if (month < 10) {
-        month = "0" + month;
+        month = '0' + month;
     }
     // let year = date.getFullYear();
     //console.log(dateofbirth);
@@ -139,9 +139,9 @@ function makeDateOfBirth() {
     let trimmedDay = trimmedDate[0];
     let trimmedMonth = trimmedDate[1];
     let trimmedYear = newDate.getFullYear();
-    let dateofbirth = (trimmedDay + "." + trimmedMonth + "." + trimmedYear);
-    // console.log("newDateMS: " + newDateMS);
-    // console.log("newDate: " + newDate);
+    let dateofbirth = (trimmedDay + '.' + trimmedMonth + '.' + trimmedYear);
+    // console.log('newDateMS: ' + newDateMS);
+    // console.log('newDate: ' + newDate);
     // console.log(dateofbirth);
     document.getElementById('dateofbirth').value = dateofbirth;
 
@@ -157,22 +157,22 @@ function copyToClipboard(id) {
 
 // called from button id saveperson
 function savePerson() {
-    // console.log("safe button pressed");
+    // console.log('safe button pressed');
     let gender = getRadioValue('gender');
-    if (gender == "m") {
+    if (gender == 'm') {
         gender = '♂';
-    } else if (gender == "f") {
+    } else if (gender == 'f') {
         gender = '♀';
     }
-    // console.log("gender: " + gender);
-    let firstname = document.getElementById("firstname").value;
-    // console.log("firstname: " + firstname);
-    let lastname = document.getElementById("lastname").value;
-    // console.log("lastname: " + lastname);
+    // console.log('gender: ' + gender);
+    let firstname = document.getElementById('firstname').value;
+    // console.log('firstname: ' + firstname);
+    let lastname = document.getElementById('lastname').value;
+    // console.log('lastname: ' + lastname);
     let dateofbirth = document.getElementById('dateofbirth').value;
-    // console.log("dateofbirth: " + dateofbirth);
+    // console.log('dateofbirth: ' + dateofbirth);
     let concat = (gender + ' ' + firstname + ' ' + lastname + ' ' + dateofbirth);
-    // console.log("concat: " + concat);
+    // console.log('concat: ' + concat);
     let id = new Date().getTime();
     // console.log(id);
     localStorage.setItem(id, concat);
