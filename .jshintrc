@@ -6,7 +6,7 @@
     "globals": {
         "femalefirstnames": true,
         "malefirstnames": true,
-        "surnames": true
+        "lastnames": true
     }
 }
 

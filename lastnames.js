@@ -10,7 +10,7 @@
 
 'use strict';
 
-let surnames = [
+let lastnames = [
     "Müller",
     "Schmidt",
     "Schneider",

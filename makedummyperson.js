@@ -49,13 +49,13 @@ function getFirstName() {
     document.getElementById("firstname").value = firstnames[r];
 }
 
-// called from button id getsurname
-function getSurname() {
+// called from button id getlastname
+function getLastName() {
     let r = Math.floor(Math.random() * 1000);
     //console.log(r);
-    //console.log(surnames[r]);
-    // surnames is defined in file surnames.js
-    document.getElementById("surname").value = surnames[r];
+    //console.log(lastnames[r]);
+    // lastnames is defined in file lastnames.js
+    document.getElementById("lastname").value = lastnames[r];
 }
 
 function ageYearsToday(day, month, year) {
@@ -150,7 +150,7 @@ function makeDateOfBirth() {
 }
 
 // called from button id copy
-function copy_to_clipboard(id) {
+function copyToClipboard(id) {
     document.getElementById(id).select();
     document.execCommand('copy');
 }
@@ -167,11 +167,11 @@ function savePerson() {
     // console.log("gender: " + gender);
     let firstname = document.getElementById("firstname").value;
     // console.log("firstname: " + firstname);
-    let surname = document.getElementById("surname").value;
-    // console.log("surname: " + surname);
+    let lastname = document.getElementById("lastname").value;
+    // console.log("lastname: " + lastname);
     let dateofbirth = document.getElementById('dateofbirth').value;
     // console.log("dateofbirth: " + dateofbirth);
-    let concat = (gender + ' ' + firstname + ' ' + surname + ' ' + dateofbirth);
+    let concat = (gender + ' ' + firstname + ' ' + lastname + ' ' + dateofbirth);
     // console.log("concat: " + concat);
     let id = new Date().getTime();
     // console.log(id);
