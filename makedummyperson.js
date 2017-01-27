@@ -112,12 +112,12 @@ function trimDate(date) {
         month = "0" + month;
     }
     // var year = date.getFullYear();
-    //console.log(birthday);
+    //console.log(dayofbirth);
     return [day, month];
 }
 
-// called from button id getbirthday
-function makeBirthdayDate() {
+// called from button id dayofbirth
+function makeDayOfBirth() {
 
     var minmaxyears = getMinMaxYears();
     var minyears = minmaxyears[0];
@@ -138,11 +138,11 @@ function makeBirthdayDate() {
     var trimmedDay = trimmedDate[0];
     var trimmedMonth = trimmedDate[1];
     var trimmedYear = newDate.getFullYear();
-    var birthday = (trimmedDay + "." + trimmedMonth + "." + trimmedYear);
+    var dayofbirth = (trimmedDay + "." + trimmedMonth + "." + trimmedYear);
     // console.log("newDateMS: " + newDateMS);
     // console.log("newDate: " + newDate);
-    // console.log(birthday);
-    document.getElementById('birthday').value = birthday;
+    // console.log(dayofbirth);
+    document.getElementById('dayofbirth').value = dayofbirth;
 
     var age = ageYearsToday(trimmedDay, trimmedMonth - 1, trimmedYear);
     document.getElementById('age').value = age;
@@ -168,9 +168,9 @@ function savePerson() {
     // console.log("firstname: " + firstname);
     var surname = document.getElementById("surname").value;
     // console.log("surname: " + surname);
-    var birthday = document.getElementById('birthday').value;
-    // console.log("birthday: " + birthday);
-    var concat = (gender + ' ' + firstname + ' ' + surname + ' ' + birthday);
+    var dayofbirth = document.getElementById('dayofbirth').value;
+    // console.log("dayofbirth: " + dayofbirth);
+    var concat = (gender + ' ' + firstname + ' ' + surname + ' ' + dayofbirth);
     // console.log("concat: " + concat);
     var id = new Date().getTime();
     // console.log(id);
