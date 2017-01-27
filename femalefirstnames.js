@@ -1,13 +1,13 @@
 /**
  * project: makedummyperson
- * file: femaleprenames.js
+ * file: femalefirstnames.js
  *
  * (c) 2017 Christian Schult <cschult@devmem.de>
  *
- * top 1000 female prenames in germany
+ * top 1000 female first names in germany
  * from: https://de.wiktionary.org/wiki/Verzeichnis:Deutsch/Liste_der_h%C3%A4ufigsten_weiblichen_Vornamen_Deutschlands
  */
-var femaleprenames = [
+var femalefirstnames = [
     "Maria",
     "Ursula",
     "Monika",

@@ -29,21 +29,23 @@ function getRadioValue(radioName) {
     }
 }      
 
-// called from button id getprename
-function getPrename() {
+// called from button id getfirstname
+function getFirstName() {
     var gender = getRadioValue('gender');
-    var prenames;
-    // vars maleprenames and femaleprenames are defined
-    // in file maleprenames.js and femaleprenames.js
+    var firstnames;
+    // vars malefirstnames and femalefirstnames are defined
+    // in file malefirstnames.js and femalefirstnames.js
     if (gender == 'm') {
-        prenames = maleprenames;
+        firstnames = malefirstnames;
+        console.log("firstname: " + firstnames);
     } else {
-        prenames = femaleprenames;
+        firstnames = femalefirstnames;
+        console.log("firstname: " + firstnames);
     }
     var r = Math.floor(Math.random() * 1000);
     // console.log(r);
-    //console.log(femaleprenames[r]);
-    document.getElementById("prename").value = prenames[r];
+    console.log(firstnames[r]);
+    document.getElementById("firstname").value = firstnames[r];
 }
 
 // called from button id getsurname
@@ -162,13 +164,13 @@ function savePerson() {
         gender = '♀';
     }
     // console.log("gender: " + gender);
-    var prename = document.getElementById("prename").value;
-    // console.log("prename: " + prename);
+    var firstname = document.getElementById("firstname").value;
+    // console.log("firstname: " + firstname);
     var surname = document.getElementById("surname").value;
     // console.log("surname: " + surname);
     var birthday = document.getElementById('birthday').value;
     // console.log("birthday: " + birthday);
-    var concat = (gender + ' ' + prename + ' ' + surname + ' ' + birthday);
+    var concat = (gender + ' ' + firstname + ' ' + surname + ' ' + birthday);
     // console.log("concat: " + concat);
     var id = new Date().getTime();
     // console.log(id);

@@ -8,7 +8,7 @@
   <head>
     <meta charset="utf-8"/>
     <meta name="description" content="generate random names and birthdays">
-    <meta name="keywords" content="generator, dummy, test, person, name, prename, birthday">
+    <meta name="keywords" content="generator, dummy, test, person, name, firstname, birthday">
     <meta name="author" content="Christian Schult">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="extern/bootstrap.min.css">
@@ -41,12 +41,12 @@
           <label class="btn btn-info" for="gender_f">weiblich</label>
         </div>
         <div class="form-group">
-          <button type="button" class="btn btn-primary" id="getprename" onclick="getPrename()">Vorname</button>
-          <label class="sr-only" for="prename">prename</label>
-          <input type="text" class="form-control" id="prename" name="prename" readonly>
+          <button type="button" class="btn btn-primary" id="getfirstname" onclick="getFirstName()">Vorname</button>
+          <label class="sr-only" for="firstname">firstname</label>
+          <input type="text" class="form-control" id="firstname" name="firstname" readonly>
         </div>
         <div class="form-group">
-          <button type="button" class="btn btn-success" id="copy" onclick="copy_to_clipboard('prename')">kopieren</button>
+          <button type="button" class="btn btn-success" id="copy" onclick="copy_to_clipboard('firstname')">kopieren</button>
         </div>
       </div> <!-- end form-inline -->
 
@@ -115,8 +115,8 @@
       </div> <!-- end form-inline -->
     </div> <!-- end container -->
 
-    <script src="femaleprenames.js"></script>
-    <script src="maleprenames.js"></script>
+    <script src="femalefirstnames.js"></script>
+    <script src="malefirstnames.js"></script>
     <script src="surnames.js"></script>
     <script src="makedummyperson.js"></script>
     
