@@ -7,7 +7,11 @@
  * top 1001 male first names in germany
  * from: * https://de.wiktionary.org/wiki/Verzeichnis:Deutsch/Liste_der_h%C3%A4ufigsten_m%C3%A4nnlichen_Vornamen_Deutschlands
  */
-var malefirstnames = [
+
+
+'use strict';
+
+let malefirstnames = [
     "Peter",
     "Wolfgang",
     "Michael",

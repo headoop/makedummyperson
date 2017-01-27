@@ -8,7 +8,9 @@
  * from: https://de.wiktionary.org/wiki/Verzeichnis:Deutsch/Liste_der_h%C3%A4ufigsten_Nachnamen_Deutschlands
 */
 
-var surnames = [
+'use strict';
+
+let surnames = [
     "Müller",
     "Schmidt",
     "Schneider",

@@ -12,16 +12,18 @@
  *
  */
 
+// /*jshint strict:false */
+'use strict';
+
 // some global vars
-var now = new Date();
+let now = new Date();
 
 
 function getRadioValue(radioName) {
-    var radios = document.getElementsByName(radioName);
-    var radioValue;
-    for (var i = 0; i < radios.length; i++) {
+    let radios = document.getElementsByName(radioName);
+    for (let i = 0; i < radios.length; i++) {
         if (radios[i].checked) {
-            radioValue = radios[i].value;
+            let radioValue = radios[i].value;
             // console.log("radioValue = " + radioName + ": " + radioValue);
             return radioValue;
         }
@@ -30,9 +32,9 @@ function getRadioValue(radioName) {
 
 // called from button id getfirstname
 function getFirstName() {
-    var gender = getRadioValue('gender');
-    var firstnames;
-    // vars malefirstnames and femalefirstnames are defined
+    let gender = getRadioValue('gender');
+    let firstnames;
+    // lets malefirstnames and femalefirstnames are defined
     // in file malefirstnames.js and femalefirstnames.js
     if (gender == 'm') {
         firstnames = malefirstnames;
@@ -41,7 +43,7 @@ function getFirstName() {
         firstnames = femalefirstnames;
         console.log("firstname: " + firstnames);
     }
-    var r = Math.floor(Math.random() * 1000);
+    let r = Math.floor(Math.random() * 1000);
     // console.log(r);
     console.log(firstnames[r]);
     document.getElementById("firstname").value = firstnames[r];
@@ -49,7 +51,7 @@ function getFirstName() {
 
 // called from button id getsurname
 function getSurname() {
-    var r = Math.floor(Math.random() * 1000);
+    let r = Math.floor(Math.random() * 1000);
     //console.log(r);
     //console.log(surnames[r]);
     // surnames is defined in file surnames.js
@@ -57,12 +59,12 @@ function getSurname() {
 }
 
 function ageYearsToday(day, month, year) {
-    var today = now;
-    var todayDay = today.getDate();
-    var todayMonth = today.getMonth();
-    var todayYear = today.getFullYear();
+    let today = now;
+    let todayDay = today.getDate();
+    let todayMonth = today.getMonth();
+    let todayYear = today.getFullYear();
 
-    var ageYears = todayYear - year;
+    let ageYears = todayYear - year;
 
     if (month > todayMonth) {
         ageYears = ageYears - 1;
@@ -81,9 +83,9 @@ function getRandomInt(min, max) {
 }
 
 function getMinMaxYears() {
-    var minborder;
-    var maxborder;
-    var selection = getRadioValue('agerank');
+    let minborder;
+    let maxborder;
+    let selection = getRadioValue('agerank');
 
     switch (selection) {
         case '3':
@@ -102,15 +104,15 @@ function getMinMaxYears() {
 }
 
 function trimDate(date) {
-    var day = date.getDate();
+    let day = date.getDate();
     if (day < 10) {
         day = "0" + day;
     }
-    var month = (1 + date.getMonth());
+    let month = (1 + date.getMonth());
     if (month < 10) {
         month = "0" + month;
     }
-    // var year = date.getFullYear();
+    // let year = date.getFullYear();
     //console.log(dateofbirth);
     return [day, month];
 }
@@ -118,32 +120,32 @@ function trimDate(date) {
 // called from button id dateofbirth
 function makeDateOfBirth() {
 
-    var minmaxyears = getMinMaxYears();
-    var minyears = minmaxyears[0];
-    var maxyears = minmaxyears[1];
+    let minmaxyears = getMinMaxYears();
+    let minyears = minmaxyears[0];
+    let maxyears = minmaxyears[1];
     // console.log(minyears);
 
-    // var nowMS = now.getTime();
-    var dateMin = new Date(now);
-    var dateMax = new Date(now);
+    // let nowMS = now.getTime();
+    let dateMin = new Date(now);
+    let dateMax = new Date(now);
 
-    var dateMinYears = new Date(dateMin.setYear(dateMin.getFullYear() - minyears)).getTime();
-    var dateMaxYears = new Date(dateMax.setYear(dateMax.getFullYear() - maxyears)).getTime();
+    let dateMinYears = new Date(dateMin.setYear(dateMin.getFullYear() - minyears)).getTime();
+    let dateMaxYears = new Date(dateMax.setYear(dateMax.getFullYear() - maxyears)).getTime();
 
-    var newDateMS = getRandomInt(dateMinYears, dateMaxYears);
-    var newDate = new Date(newDateMS);
+    let newDateMS = getRandomInt(dateMinYears, dateMaxYears);
+    let newDate = new Date(newDateMS);
 
-    var trimmedDate = trimDate(newDate);
-    var trimmedDay = trimmedDate[0];
-    var trimmedMonth = trimmedDate[1];
-    var trimmedYear = newDate.getFullYear();
-    var dateofbirth = (trimmedDay + "." + trimmedMonth + "." + trimmedYear);
+    let trimmedDate = trimDate(newDate);
+    let trimmedDay = trimmedDate[0];
+    let trimmedMonth = trimmedDate[1];
+    let trimmedYear = newDate.getFullYear();
+    let dateofbirth = (trimmedDay + "." + trimmedMonth + "." + trimmedYear);
     // console.log("newDateMS: " + newDateMS);
     // console.log("newDate: " + newDate);
     // console.log(dateofbirth);
     document.getElementById('dateofbirth').value = dateofbirth;
 
-    var age = ageYearsToday(trimmedDay, trimmedMonth - 1, trimmedYear);
+    let age = ageYearsToday(trimmedDay, trimmedMonth - 1, trimmedYear);
     document.getElementById('age').value = age;
 }
 
@@ -156,39 +158,39 @@ function copy_to_clipboard(id) {
 // called from button id saveperson
 function savePerson() {
     // console.log("safe button pressed");
-    var gender = getRadioValue('gender');
+    let gender = getRadioValue('gender');
     if (gender == "m") {
         gender = '♂';
     } else if (gender == "f") {
         gender = '♀';
     }
     // console.log("gender: " + gender);
-    var firstname = document.getElementById("firstname").value;
+    let firstname = document.getElementById("firstname").value;
     // console.log("firstname: " + firstname);
-    var surname = document.getElementById("surname").value;
+    let surname = document.getElementById("surname").value;
     // console.log("surname: " + surname);
-    var dateofbirth = document.getElementById('dateofbirth').value;
+    let dateofbirth = document.getElementById('dateofbirth').value;
     // console.log("dateofbirth: " + dateofbirth);
-    var concat = (gender + ' ' + firstname + ' ' + surname + ' ' + dateofbirth);
+    let concat = (gender + ' ' + firstname + ' ' + surname + ' ' + dateofbirth);
     // console.log("concat: " + concat);
-    var id = new Date().getTime();
+    let id = new Date().getTime();
     // console.log(id);
     localStorage.setItem(id, concat);
     writePersonHtml(id);
 }
 
 function writePersonHtml(id) {
-    var persons = document.getElementById('persons');
-    var p = document.createElement('p');
+    let persons = document.getElementById('persons');
+    let p = document.createElement('p');
     p.setAttribute('id', id);
-    var button = document.createElement('button');
-    var button_text = document.createTextNode('löschen');
+    let button = document.createElement('button');
+    let button_text = document.createTextNode('löschen');
     // button.setAttribute('id', id);
     button.setAttribute('type', 'button');
     button.setAttribute('class', 'btn btn-danger btn-xs');
     button.setAttribute('onclick', 'deletePerson(' + id + ')');
     button.appendChild(button_text);
-    var textnode = document.createTextNode(localStorage.getItem(id) + ' ');
+    let textnode = document.createTextNode(localStorage.getItem(id) + ' ');
     persons.appendChild(p);
     p.appendChild(textnode);
     p.appendChild(button);
@@ -206,7 +208,7 @@ function clearLocalstorage() {
 
 function removePersonsHtml() {
     document.getElementById('persons').outerHTML='';
-    var p = document.createElement('p');
+    let p = document.createElement('p');
     p.setAttribute('id', 'persons');
     document.getElementById('localstorage').appendChild(p);
 }
@@ -218,8 +220,8 @@ function deletePersons() {
 
 function init() {
     if (localStorage.length !== 0) {
-        for (var i = 0; i < localStorage.length; i++){
-            var key = localStorage.key(i);
+        for (let i = 0; i < localStorage.length; i++){
+            let key = localStorage.key(i);
             writePersonHtml(key);
             // console.log(key, localStorage[key]);
         }

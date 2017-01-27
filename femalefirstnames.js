@@ -7,7 +7,10 @@
  * top 1003 female first names in germany
  * from: https://de.wiktionary.org/wiki/Verzeichnis:Deutsch/Liste_der_h%C3%A4ufigsten_weiblichen_Vornamen_Deutschlands
  */
-var femalefirstnames = [
+
+'use strict';
+
+let femalefirstnames = [
     "Maria",
     "Ursula",
     "Monika",
