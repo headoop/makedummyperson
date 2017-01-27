@@ -104,8 +104,6 @@ function getMinMaxYears() {
     return [minborder, maxborder];
 }
 
-function pad(n) {return n < 10 ? '0' + n : n;}
-
 // called from button id dateofbirth
 function makeDateOfBirth() {
 
