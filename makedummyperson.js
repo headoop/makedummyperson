@@ -12,7 +12,9 @@
  *
  */
 
+
 'use strict';
+
 
 function getRadioValue(radioName) {
     let radios = document.getElementsByName(radioName);
@@ -24,6 +26,7 @@ function getRadioValue(radioName) {
         }
     }
 }      
+
 
 // called from button id getfirstname
 function getFirstName() {
@@ -42,6 +45,7 @@ function getFirstName() {
     document.getElementById('firstname').value = firstnames[r];
 }
 
+
 // called from button id getlastname
 function getLastName() {
     let r = Math.floor(Math.random() * 1000);
@@ -50,6 +54,7 @@ function getLastName() {
     // lastnames is defined in file lastnames.js
     document.getElementById('lastname').value = lastnames[r];
 }
+
 
 function ageYearsToday(today, newDate) {
     
@@ -75,9 +80,11 @@ function ageYearsToday(today, newDate) {
     return ageYears;
 }
 
+
 function getRandomInt(min, max) {
     return Math.floor(Math.random() * (max - min + 1) + min);
 }
+
 
 function getMinMaxYears() {
     let minborder;
@@ -103,6 +110,7 @@ function getMinMaxYears() {
     }
     return [minborder, maxborder];
 }
+
 
 // called from button id dateofbirth
 function makeDateOfBirth() {
@@ -130,11 +138,13 @@ function makeDateOfBirth() {
     document.getElementById('age').value = age;
 }
 
+
 // called from button id copy
 function copyToClipboard(id) {
     document.getElementById(id).select();
     document.execCommand('copy');
 }
+
 
 // called from button id saveperson
 function savePerson() {
@@ -160,6 +170,7 @@ function savePerson() {
     writePersonHtml(id);
 }
 
+
 function writePersonHtml(id) {
     let persons = document.getElementById('persons');
     let p = document.createElement('p');
@@ -177,15 +188,18 @@ function writePersonHtml(id) {
     p.appendChild(button);
 }
 
+
 function deletePerson(key) {
     // console.log('delete: ' + key);
     localStorage.removeItem(key);
     document.getElementById(key).outerHTML='';
 }
 
+
 function clearLocalstorage() {
     localStorage.clear();
 }
+
 
 function removePersonsHtml() {
     document.getElementById('persons').outerHTML='';
@@ -194,10 +208,12 @@ function removePersonsHtml() {
     document.getElementById('localstorage').appendChild(p);
 }
 
+
 function deletePersons() {
     clearLocalstorage();
     removePersonsHtml();
 }
+
 
 function init() {
     if (localStorage.length !== 0) {
@@ -208,5 +224,6 @@ function init() {
         }
     }
 }
+
 
 window.onload = init;
