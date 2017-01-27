@@ -180,8 +180,8 @@ function savePerson() {
 
 function writePersonHtml(id) {
     var persons = document.getElementById('persons');
-    var new_p = document.createElement('p');
-    new_p.setAttribute('id', id);
+    var p = document.createElement('p');
+    p.setAttribute('id', id);
     var button = document.createElement('button');
     var button_text = document.createTextNode('löschen');
     // button.setAttribute('id', id);
@@ -189,10 +189,10 @@ function writePersonHtml(id) {
     button.setAttribute('class', 'btn btn-danger btn-xs');
     button.setAttribute('onclick', 'deletePerson(' + id + ')');
     button.appendChild(button_text);
-    var newText = document.createTextNode(localStorage.getItem(id) + ' ');
-    persons.appendChild(new_p);
-    new_p.appendChild(newText);
-    new_p.appendChild(button);
+    var textnode = document.createTextNode(localStorage.getItem(id) + ' ');
+    persons.appendChild(p);
+    p.appendChild(textnode);
+    p.appendChild(button);
 }
 
 function deletePerson(key) {
@@ -207,9 +207,9 @@ function clearLocalstorage() {
 
 function removePersonsHtml() {
     document.getElementById('persons').outerHTML='';
-    var new_persons = document.createElement('p');
-    new_persons.setAttribute('id', 'persons');
-    document.getElementById('localstorage').appendChild(new_persons);
+    var p = document.createElement('p');
+    p.setAttribute('id', 'persons');
+    document.getElementById('localstorage').appendChild(p);
 }
 
 function deletePersons() {
