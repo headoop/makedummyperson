@@ -29,6 +29,7 @@
 
     <div class="container bg-1 text-right" id="center">
 
+      <!-- FIRSTNAME -->
       <div class="form-inline">
         <div class="form-group">
           <input type="radio" name="gender" value="m" id="gender_m" checked="checked">
@@ -50,6 +51,7 @@
         </div>
       </div> <!-- end form-inline -->
 
+      <!-- LASTNAME -->
       <div class="form-inline">
         <div class="form-group">
           <button type="button" class="btn btn-primary" id="getlastname" onclick="getLastName()">Nachname</button>
@@ -59,6 +61,7 @@
         </div>
       </div> <!-- end form-inline -->
     
+      <!-- BIRTHDAY -->
       <div class="form-inline">
         <div class="form-group">
           <input type="radio" name="agerank" value="3" id="agerank_3">
@@ -82,6 +85,7 @@
         </div>
       </div> <!-- end form-inline -->
 
+      <!-- AGE -->
       <div class="form-inline">
         <div class="form-group">
           <label for="age" class="age"><span class="text-muted">Alter:</span></label>
@@ -90,6 +94,7 @@
         </div>
       </div> <!-- end form-inline -->
       
+      <!-- SAVE -->
       <div class="form-inline text-center">
         <div class="form-group">
           <button type="submit" class="btn btn-success" id="saveperson" onclick="savePerson()">speichern</button>
@@ -98,6 +103,7 @@
 
     </div> <!-- end container -->
 
+    <!-- LIST OF PERSONS -->
     <div class="container bg-2" id="localstorage">
       <p id="spheading">
         <h4>gespeicherte Personen</h4>
