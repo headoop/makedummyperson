@@ -94,10 +94,14 @@ function getMinMaxYears() {
     switch (selection) {
         case '0':
             minborder = 0;
-            maxborder = 6;
+            maxborder = 5;
             break;
         case '6':
             minborder = 6;
+            maxborder = 15;
+            break;
+        case '16':
+            minborder = 16;
             maxborder = 17;
             break;
         case '18':
