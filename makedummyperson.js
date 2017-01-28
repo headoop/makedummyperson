@@ -9,7 +9,9 @@
 
 /*
  * TODO:
- *
+ * - select birthday is tomorrow (18th, 21st)
+ * - disable button 'kopieren' if input is empty
+ * - disable button 'alle löschen' if list of persons is empty
  */
 
 
