@@ -15,24 +15,21 @@
  *
  */
 
-.jumbotron {
-    background-color: #a7b3a5!important;
-    /*height: 200px;*/
-    padding-top: 0.7em;
-    padding-bottom: 0.7em;
-    margin-left: 15%;
-    margin-right: 15%;
+
+body {
+    /*background-color: #a7b3a5;*/
+    background-color: #eae3ea;
 }
 
 #top {
     background-color: #a7b3a5;
-    margin-bottom: 30px;
+    /*margin-bottom: 30px;*/
 }
 
 .bg-1 {
     background-color: #eae3ea;
     /*color: "black";*/
-    margin-bottom: 30px;
+    /*margin-bottom: 30px;*/
 }
 
 .bg-2 {
@@ -62,7 +59,7 @@ a[href^="mailto"] {
 }
 
 .form-inline {
-    margin:2em;
+    margin:1.5em;
 }
 
 input#age {
@@ -73,6 +70,10 @@ input#age {
     /*outline: none;*/
     /*outline-offset: 0;*/
     box-shadow: none;
+}
+
+#localstorage {
+    text-align: right;
 }
 
 /*
