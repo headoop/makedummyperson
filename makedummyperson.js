@@ -59,6 +59,7 @@ function getLastName() {
 }
 
 
+// called from makeDateOfBirth()
 function ageYearsToday(today, newDate) {
     
     // console.log('today: ' + today);
@@ -84,11 +85,13 @@ function ageYearsToday(today, newDate) {
 }
 
 
+// called from makeDateOfBirth()
 function getRandomInt(min, max) {
     return Math.floor(Math.random() * (max - min + 1) + min);
 }
 
 
+// called from makeDateOfBirth()
 function getMinMaxYears() {
     let minborder;
     let maxborder;
@@ -119,7 +122,7 @@ function getMinMaxYears() {
 }
 
 
-// called from button id dateofbirth
+// called from makedummyperson.html
 function makeDateOfBirth() {
 
     let minmaxyears = getMinMaxYears();
@@ -192,6 +195,7 @@ function createId() {
 }
 
 
+// called from savePerson()
 function writePersonHtml(id) {
     let persons = document.getElementById('persons');
     let p = document.createElement('p');
@@ -214,6 +218,7 @@ function writePersonHtml(id) {
 }
 
 
+// called from makedummyperson.html
 function deletePerson(key) {
     // console.log('delete: ' + key);
     localStorage.removeItem(key);
@@ -221,11 +226,13 @@ function deletePerson(key) {
 }
 
 
+// called from deletePersons()
 function clearLocalstorage() {
     localStorage.clear();
 }
 
 
+// called from deletePersons()
 function removePersonsHtml() {
     document.getElementById('persons').outerHTML='';
     let p = document.createElement('p');
@@ -234,6 +241,7 @@ function removePersonsHtml() {
 }
 
 
+// called from makedummyperson.html
 function deletePersons() {
     clearLocalstorage();
     removePersonsHtml();
