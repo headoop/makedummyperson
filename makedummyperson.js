@@ -180,10 +180,14 @@ function savePerson() {
 }
 
 
+// additionally to milliseconds since 1970 we also 
+// add a random floating point number between 0 - 1
+// with up to 20 digits after decimal point (decimal32?)
 function createId() {
+    let t = new Date().getTime().toString();
     let r = Math.random();
-    let t = new Date().getTime();
-    let id = t.toString() + r.toString();
+    let id = t + r;
+    // console.log('typeof id: ' + typeof(id));
     return id;  // string
 }
 
