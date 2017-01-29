@@ -171,10 +171,20 @@ function savePerson() {
     // console.log('dateofbirth: ' + dateofbirth);
     let concat = (gender + ' ' + firstname + ' ' + lastname + ' ' + dateofbirth);
     // console.log('concat: ' + concat);
-    let id = new Date().getTime();
     // console.log(id);
+    let id = createId();
+    // console.log('id: ' + id);
+    // console.log('typeof id: ' + typeof(id));
     localStorage.setItem(id, concat);
     writePersonHtml(id);
+}
+
+
+function createId() {
+    let r = Math.random();
+    let t = new Date().getTime();
+    let id = t.toString() + r.toString();
+    return id;  // string
 }
 
 
@@ -182,12 +192,16 @@ function writePersonHtml(id) {
     let persons = document.getElementById('persons');
     let p = document.createElement('p');
     p.setAttribute('id', id);
+    // console.log('typeof id: ' + typeof(id));
     let button = document.createElement('button');
     let button_text = document.createTextNode('löschen');
     // button.setAttribute('id', id);
     button.setAttribute('type', 'button');
     button.setAttribute('class', 'btn btn-danger btn-xs');
-    button.setAttribute('onclick', 'deletePerson(' + id + ')');
+    // id is of type 'string' so it has to be quoted, else deletePerson is
+    // called with a number and Javascript will only use last 4 digits after
+    // decimal point
+    button.setAttribute('onclick', 'deletePerson(' + '\'' + id + '\'' + ')');
     button.appendChild(button_text);
     let textnode = document.createTextNode(localStorage.getItem(id) + ' ');
     persons.appendChild(p);
