@@ -253,13 +253,14 @@ function deletePersons() {
 function testStorage() {
 
     let x = new Date().valueOf();
+    // console.log('x: ' + x);
 
     let d = document.createElement('div');
     d.setAttribute('class', 'error');
-    let m = document.createTextNode('localStorage not working!');
+    let m = document.createTextNode('lokales Speichern (localStorage) nicht verfügbar!');
     let p1 = document.createElement('p');
     let p2 = document.createElement('p');
-    let h = document.createTextNode('In Internet Explorer: select "Extras" -> "Internet Options" -> "Advanced" Tab -> Go to "Security" -> check "Enable DOM-Storage"');
+    let h = document.createTextNode('Im Internet Explorer unter "Extras" -> "Internet Optionen" -> "Erweitert" -> "Sicherheit" -> check "Enable DOM-Storage"');
     d.appendChild(m);
     d.appendChild(p1);
     d.appendChild(h);
