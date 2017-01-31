@@ -249,6 +249,32 @@ function deletePersons() {
 }
 
 
+function testStorage() {
+
+    let x = new Date().valueOf();
+
+    let d = document.createElement('div');
+    d.setAttribute('class', 'error');
+    let m = document.createTextNode('localStorage not working!');
+    let p1 = document.createElement('p');
+    let p2 = document.createElement('p');
+    let h = document.createTextNode('In Internet Explorer: select "Extras" -> "Internet Options" -> "Advanced" Tab -> Go to "Security" -> check "Enable DOM-Storage"');
+    d.appendChild(m);
+    d.appendChild(p1);
+    d.appendChild(h);
+    d.appendChild(p2);
+
+    try {
+        localStorage.setItem(x, x);
+        let r = localStorage.removeItem(x);
+        return r;
+    } catch (exception) {
+        let etext = document.getElementById('localstorageexception');
+        etext.appendChild(d);
+    } 
+}
+
+
 function init() {
     if (localStorage.length !== 0) {
         for (let i = 0; i < localStorage.length; i++){
