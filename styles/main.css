@@ -76,6 +76,11 @@ input#age {
     text-align: right;
 }
 
+.error {
+    /*background-color: red;*/
+    color: red;
+}
+
 /*
 .footer {
   position: absolute;
