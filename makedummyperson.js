@@ -250,6 +250,7 @@ function deletePersons() {
 }
 
 
+// called from init()
 function testStorage() {
 
     let x = new Date().valueOf();
@@ -276,7 +277,6 @@ function testStorage() {
         // console.log('addEveLiStorageButtons');
         loadStorage();
         // console.log('loadStorage');
-        
     } catch (exception) {
         // let etext = document.getElementById('localstorageexception');
         let etext = document.getElementById('persons');
@@ -289,6 +289,7 @@ function testStorage() {
 }
 
 
+// called from testStorage
 function addEveLiStorageButtons() {
     let deletepersons = document.getElementById('deletepersons');
     deletepersons.removeAttribute('disabled');
@@ -298,6 +299,8 @@ function addEveLiStorageButtons() {
     saveperson.addEventListener('click', savePerson);
 }
 
+
+// called from testStorage()
 function loadStorage() {
     if (localStorage.length !== 0) {
         for (let i = 0; i < localStorage.length; i++){
@@ -309,10 +312,10 @@ function loadStorage() {
 }
 
 
+// called when DOM is loaded
 function init() {
-
     testStorage();
-
 }
+
 
 document.addEventListener('DOMContentLoaded', init);
