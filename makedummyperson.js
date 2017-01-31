@@ -289,9 +289,16 @@ function testStorage() {
 }
 
 
-function init() {
-    testStorage();
+function addEveLiStorageButtons() {
+    let deletepersons = document.getElementById('deletepersons');
+    deletepersons.removeAttribute('disabled');
+    deletepersons.addEventListener('click', deletePersons);
+    let saveperson = document.getElementById('saveperson');
+    saveperson.removeAttribute('disabled');
+    saveperson.addEventListener('click', savePerson);
+}
 
+function loadStorage() {
     if (localStorage.length !== 0) {
         for (let i = 0; i < localStorage.length; i++){
             let key = localStorage.key(i);
