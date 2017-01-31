@@ -290,5 +290,4 @@ function init() {
     }
 }
 
-
-window.onload = init;
+document.addEventListener('DOMContentLoaded', init);
