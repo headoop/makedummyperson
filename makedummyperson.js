@@ -308,4 +308,11 @@ function loadStorage() {
     }
 }
 
+
+function init() {
+
+    testStorage();
+
+}
+
 document.addEventListener('DOMContentLoaded', init);
