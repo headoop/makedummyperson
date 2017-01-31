@@ -268,11 +268,23 @@ function testStorage() {
 
     try {
         localStorage.setItem(x, x);
+        // console.log('x: ' + x);
         let r = localStorage.removeItem(x);
-        return r;
+        // console.log('r: ' + r);
+        //return r;
+        addEveLiStorageButtons();
+        // console.log('addEveLiStorageButtons');
+        loadStorage();
+        // console.log('loadStorage');
+        
     } catch (exception) {
-        let etext = document.getElementById('localstorageexception');
+        // let etext = document.getElementById('localstorageexception');
+        let etext = document.getElementById('persons');
         etext.appendChild(d);
+        let deletepersons = document.getElementById('deletepersons');
+        deletepersons.setAttribute('disabled', 'disabled');
+        let saveperson = document.getElementById('saveperson');
+        saveperson.setAttribute('disabled',  'disabled');
     } 
 }
 
