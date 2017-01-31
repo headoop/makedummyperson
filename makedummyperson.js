@@ -158,6 +158,9 @@ function copyToClipboard(id) {
 
 // called from button id saveperson
 function savePerson() {
+
+    testStorage();
+
     // console.log('safe button pressed');
     let gender = getRadioValue('gender');
     if (gender == 'm') {
