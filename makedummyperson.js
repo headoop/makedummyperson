@@ -9,6 +9,7 @@
 
 /*
  * TODO:
+ * - add bootstrap alert with close symbol to testStorage()
  * - rewrite: object oriented
  * - select birthday is tomorrow (18th, 21st)
  * - disable button 'kopieren' if input is empty
