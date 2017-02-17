@@ -29,7 +29,7 @@ function getRadioValue(radioName) {
             return radioValue;
         }
     }
-}      
+}
 
 
 // called from button id getfirstname
@@ -62,7 +62,7 @@ function getLastName() {
 
 // called from makeDateOfBirth()
 function ageYearsToday(today, newDate) {
-    
+
     // console.log('today: ' + today);
     let todayDay = today.getDate();
     let todayMonth = today.getMonth();
@@ -75,8 +75,7 @@ function ageYearsToday(today, newDate) {
 
     if (newMonth > todayMonth) {
         ageYears = ageYears - 1;
-    }
-    else if (newMonth == todayMonth) {
+    } else if (newMonth == todayMonth) {
         if (todayDay < newDay) {
             ageYears = ageYears - 1;
         }
@@ -121,7 +120,6 @@ function getMinMaxYears() {
     }
     return [minborder, maxborder];
 }
-
 
 // called from makedummyperson.html
 function makeDateOfBirth() {
@@ -194,7 +192,7 @@ function createId() {
     let r = Math.random();
     let id = t + r;
     // console.log('typeof id: ' + typeof(id));
-    return id;  // string
+    return id; // string
 }
 
 
@@ -225,7 +223,7 @@ function writePersonHtml(id) {
 function deletePerson(key) {
     // console.log('delete: ' + key);
     localStorage.removeItem(key);
-    document.getElementById(key).outerHTML='';
+    document.getElementById(key).outerHTML = '';
 }
 
 
@@ -237,7 +235,7 @@ function clearLocalstorage() {
 
 // called from deletePersons()
 function removePersonsHtml() {
-    document.getElementById('persons').outerHTML='';
+    document.getElementById('persons').outerHTML = '';
     let p = document.createElement('p');
     p.setAttribute('id', 'persons');
     document.getElementById('localstorage').appendChild(p);
@@ -285,8 +283,8 @@ function testStorage() {
         let deletepersons = document.getElementById('deletepersons');
         deletepersons.setAttribute('disabled', 'disabled');
         let saveperson = document.getElementById('saveperson');
-        saveperson.setAttribute('disabled',  'disabled');
-    } 
+        saveperson.setAttribute('disabled', 'disabled');
+    }
 }
 
 
@@ -304,7 +302,7 @@ function addEveLiStorageButtons() {
 // called from testStorage()
 function loadStorage() {
     if (localStorage.length !== 0) {
-        for (let i = 0; i < localStorage.length; i++){
+        for (let i = 0; i < localStorage.length; i++) {
             let key = localStorage.key(i);
             writePersonHtml(key);
             // console.log(key, localStorage[key]);
